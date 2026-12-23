@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light only" />
+  <title>武術 場館交通指南｜116年全國中等學校運動會・新之所向</title>
+  <meta name="theme-color" content="#8131B0" />
+  <style>
+    :root { color-scheme: light only; --purple: #8131B0; --purple-deep: #5B1E82; --purple-soft: #F3E9FB; --purple-tint: #FAF6FE; --purple-border: #E4D2F2; --pink: #FF9AC3; --pink-deep: #D4206E; --pink-soft: #FFF0F6; --yellow: #FFE600; --yellow-soft: #FFFBE0; --cyan: #62EBFF; --cyan-deep: #007A94; --cyan-soft: #E8FBFF; --ink: #271538; --muted: #5C4B6E; --subtle: #7A698C; --radius: 20px; --shadow-sm: 0 4px 14px rgba(129, 49, 176, 0.08); --shadow-md: 0 12px 30px rgba(129, 49, 176, 0.11); --shadow-lg: 0 20px 44px rgba(129, 49, 176, 0.16); --maxw: 1120px; }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; background: #FFFFFF; }
+    body { margin: 0; font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif; color: var(--ink); background: linear-gradient(180deg, #FFFFFF 0%, #FAF7FD 48%, #FFFFFF 100%); line-height: 1.6; overflow-x: hidden; }
+    svg { max-width: 100%; display: block; }
+    .container { width: min(100% - 32px, var(--maxw)); margin-inline: auto; }
+    .topbar { position: sticky; top: 0; z-index: 40; background: rgba(255,255,255,0.96); backdrop-filter: blur(12px); border-bottom: 2px solid var(--purple-border); }
+    .topbar-inner { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 0; }
+    .brand { display: flex; align-items: center; gap: 8px; text-decoration: none; color: var(--purple-deep); font-weight: 900; font-size: 0.96rem; white-space: nowrap; }
+    .brand-badge { background: var(--purple); color: #FFF; font-weight: 900; font-size: 0.8rem; padding: 3px 9px; border-radius: 999px; }
+    .brand-divider { width: 1.5px; height: 18px; background: var(--purple-border); }
+    .nav-links { display: flex; align-items: center; gap: 4px; }
+    .nav-links a { text-decoration: none; color: var(--muted); font-size: 0.86rem; font-weight: 700; padding: 7px 12px; border-radius: 999px; white-space: nowrap; }
+    .nav-links a:hover { background: var(--purple-soft); color: var(--purple); }
+    .nav-cta { display: inline-flex; align-items: center; gap: 6px; background: var(--purple); color: #FFF; font-weight: 800; font-size: 0.84rem; padding: 8px 16px; border-radius: 999px; text-decoration: none; white-space: nowrap; }
+    .hero { padding: 46px 0 48px; background: #FFF; border-bottom: 1px solid var(--purple-border); }
+    .hero-grid { display: grid; grid-template-columns: 1.06fr 0.94fr; gap: 32px; align-items: center; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 8px; padding: 5px 14px; border-radius: 999px; background: var(--purple-soft); border: 1.5px solid var(--purple-border); color: var(--purple-deep); font-size: 0.82rem; font-weight: 800; margin-bottom: 14px; }
+    .eyebrow-badge { background: var(--purple); color: #FFF; font-size: 0.72rem; font-weight: 900; padding: 1px 8px; border-radius: 999px; }
+    .hero h1 { margin: 0 0 12px; font-size: clamp(2.0rem, 4.2vw, 3.05rem); line-height: 1.18; font-weight: 900; }
+    .hero h1 .hl { color: var(--purple); }
+    .hero-sub { margin: 0 0 18px; color: var(--muted); font-size: 1rem; }
+    .meta-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .address-row { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 10px; background: var(--purple-tint); border: 1.5px solid var(--purple-border); border-radius: 14px; padding: 9px 14px; margin-bottom: 22px; font-size: 0.94rem; }
+    .copy-btn { border: 1.5px solid var(--purple); background: #FFF; color: var(--purple); font-size: 0.76rem; font-weight: 800; padding: 4px 10px; border-radius: 8px; cursor: pointer; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .hero-art { border-radius: 24px; overflow: hidden; border: 3px solid var(--purple); aspect-ratio: 16 / 10; background: var(--purple); }
+    .hero-art svg { width: 100%; height: 100%; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 7px; font-weight: 800; font-size: 0.92rem; padding: 11px 20px; border-radius: 12px; text-decoration: none; border: 2px solid transparent; cursor: pointer; }
+    .btn-primary { background: var(--purple); color: #FFF; }
+    .btn-outline { background: #FFF; color: var(--purple); border-color: var(--purple-border); }
+    .btn-sm { padding: 9px 14px; font-size: 0.85rem; border-radius: 10px; }
+    .quick-strip { padding: 24px 0 0; }
+    .quick-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+    .quick-tile { background: #FFF; border: 1.5px solid var(--purple-border); border-radius: 16px; padding: 14px 16px; text-decoration: none; color: inherit; box-shadow: var(--shadow-sm); display: flex; align-items: center; gap: 12px; }
+    .tile-icon { width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; flex-shrink: 0; font-size: 1.2rem; }
+    .tile-title { font-weight: 900; font-size: 0.94rem; }
+    .tile-desc { font-size: 0.77rem; color: var(--subtle); }
+    section { padding: 52px 0 4px; }
+    .section-head { margin-bottom: 22px; }
+    .section-tag { display: inline-block; font-size: 0.74rem; font-weight: 900; color: var(--purple); background: var(--purple-soft); padding: 4px 12px; border-radius: 999px; margin-bottom: 8px; }
+    h2 { margin: 0; font-size: clamp(1.5rem, 2.8vw, 2rem); font-weight: 900; }
+    .section-note { margin: 5px 0 0; color: var(--muted); font-size: 0.93rem; }
+    .card { background: #FFF; border: 1.5px solid var(--purple-border); border-radius: var(--radius); box-shadow: var(--shadow-sm); padding: 22px; }
+    .pill { display: inline-flex; align-items: center; font-size: 0.75rem; font-weight: 800; padding: 3px 10px; border-radius: 999px; white-space: nowrap; }
+    .pill-pink { background: var(--pink-soft); color: var(--pink-deep); }
+    .pill-purple { background: var(--purple-soft); color: var(--purple); }
+    .pill-yellow { background: var(--yellow-soft); color: #7C5B00; }
+    .pill-cyan { background: var(--cyan-soft); color: var(--cyan-deep); }
+    .event-banner { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 24px; align-items: center; border-left: 6px solid var(--purple); background: linear-gradient(135deg, #FFF 0%, var(--purple-tint) 100%); padding: 28px 30px; }
+    .event-banner h3 { margin: 8px 0 6px; font-size: clamp(1.4rem, 2.4vw, 1.8rem); font-weight: 900; }
+    .event-date-lg { font-size: 1.15rem; font-weight: 900; color: var(--purple); margin-bottom: 6px; }
+    .event-facts { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .fact-box { background: #FFF; border: 1.5px solid var(--purple-border); border-radius: 14px; padding: 14px 16px; }
+    .fact-label { font-size: 0.74rem; font-weight: 800; color: var(--subtle); }
+    .fact-val { font-size: 1rem; font-weight: 900; color: var(--purple-deep); margin-top: 2px; }
+    .dropoff-layout { display: grid; grid-template-columns: 1.16fr 0.84fr; gap: 18px; align-items: stretch; }
+    .dropoff-map-card { padding: 0; overflow: hidden; display: flex; flex-direction: column; border: 2px solid var(--purple-border); }
+    .diagram-stage { position: relative; width: 100%; aspect-ratio: 16 / 10; background: #F4EFFB; overflow: hidden; cursor: zoom-in; flex: 1; }
+    .diagram-stage svg { width: 100%; height: 100%; }
+    .zoom-hint { position: absolute; right: 12px; bottom: 12px; background: rgba(129,49,176,0.92); color: #FFF; font-size: 0.74rem; font-weight: 800; padding: 5px 11px; border-radius: 999px; pointer-events: none; }
+    .photo-caption { padding: 13px 18px; font-size: 0.86rem; color: var(--muted); border-top: 1px solid var(--purple-border); display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; background: #FFF; }
+    .dropoff-list { display: flex; flex-direction: column; gap: 14px; }
+    .dropoff-item { border-left: 5px solid var(--pink-deep); display: flex; flex-direction: column; gap: 10px; padding: 18px 20px; }
+    .dropoff-item.secondary { border-left-color: var(--purple); }
+    .dropoff-header { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+    .dropoff-title { margin: 0; font-size: 1.06rem; font-weight: 900; }
+    .dropoff-desc { margin: 0; font-size: 0.88rem; color: var(--muted); }
+    .notice-box { background: var(--purple-tint); border: 1.5px solid var(--purple-border); color: var(--purple-deep); border-radius: 14px; padding: 13px 16px; font-size: 0.86rem; margin-top: auto; }
+    .filter-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+    .filter-tab { border: 1.5px solid var(--purple-border); background: #FFF; color: var(--muted); font-size: 0.87rem; font-weight: 800; padding: 8px 16px; border-radius: 999px; cursor: pointer; }
+    .filter-tab.active { background: var(--purple); color: #FFF; border-color: var(--purple); }
+    .parking-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; }
+    .park-card { display: flex; flex-direction: column; gap: 10px; padding: 19px; }
+    .park-card.hidden { display: none; }
+    .park-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+    .park-code { display: inline-grid; place-items: center; min-width: 44px; height: 36px; padding: 0 10px; border-radius: 10px; background: var(--purple); color: #FFF; font-weight: 900; font-size: 0.88rem; }
+    .park-code.vip { background: var(--pink-deep); }
+    .park-name { margin: 0; font-size: 1.02rem; font-weight: 900; }
+    .park-specs { display: flex; flex-wrap: wrap; gap: 6px; }
+    .park-addr { font-size: 0.85rem; color: var(--muted); margin: 0; }
+    .park-footer { margin-top: auto; }
+    .park-footer .btn { width: 100%; }
+    .transit-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 18px; align-items: start; }
+    .rail-list { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 18px; }
+    .rail-card { background: var(--purple-tint); border: 1.5px solid var(--purple-border); border-left: 5px solid var(--purple); border-radius: 14px; padding: 13px 15px; }
+    .rail-card.cyan { border-left-color: var(--cyan-deep); background: var(--cyan-soft); }
+    .rail-card.pink { border-left-color: var(--pink-deep); background: var(--pink-soft); }
+    .rail-title { font-size: 0.82rem; font-weight: 900; color: var(--purple-deep); }
+    .rail-name { font-size: 1.05rem; font-weight: 900; margin: 2px 0; }
+    .rail-desc { font-size: 0.82rem; color: var(--muted); }
+    .bus-table { width: 100%; border-collapse: collapse; font-size: 0.87rem; }
+    .bus-table th, .bus-table td { text-align: left; padding: 11px 8px; border-bottom: 1px solid var(--purple-border); vertical-align: top; }
+    .bus-table th { font-size: 0.78rem; color: var(--purple-deep); background: var(--purple-tint); }
+    .bus-chips { display: flex; flex-wrap: wrap; gap: 5px; }
+    .bus-chip { background: var(--purple-soft); color: var(--purple-deep); font-weight: 800; font-size: 0.76rem; padding: 2px 8px; border-radius: 6px; white-space: nowrap; }
+    .route-list { margin: 8px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 0.88rem; color: var(--muted); }
+    .route-list li { background: var(--purple-tint); border: 1px solid var(--purple-border); border-radius: 12px; padding: 11px 14px; }
+    .qr-banner { background: linear-gradient(135deg, var(--purple-tint) 0%, #FFF 55%, var(--purple-soft) 100%); border: 2px solid var(--purple); border-radius: 24px; padding: 34px 36px; display: grid; grid-template-columns: 1fr auto; gap: 28px; align-items: center; }
+    .qr-info { display: flex; flex-direction: column; gap: 10px; align-items: flex-start; }
+    .qr-url { font-family: monospace; font-size: 0.84rem; background: #FFF; border: 1.5px solid var(--purple-border); padding: 7px 14px; border-radius: 10px; color: var(--purple); font-weight: 700; }
+    .qr-frame { background: #FFF; padding: 14px; border-radius: 18px; border: 2.5px solid var(--purple); width: 204px; height: 204px; display: grid; place-items: center; }
+    footer { margin-top: 56px; background: var(--purple); color: #FFF; padding: 28px 0 34px; font-size: 0.88rem; border-top: 5px solid var(--yellow); }
+    .footer-brand { background: #FFF; color: var(--purple-deep); font-weight: 900; padding: 6px 14px; border-radius: 10px; display: inline-block; }
+    footer a { color: var(--yellow); text-decoration: none; font-weight: 800; }
+    .lightbox { position: fixed; inset: 0; z-index: 100; background: rgba(91,30,130,0.88); display: none; align-items: center; justify-content: center; padding: 20px; }
+    .lightbox.open { display: flex; }
+    .lightbox-inner { max-width: min(1040px, 100%); display: flex; flex-direction: column; align-items: center; gap: 10px; }
+    .lightbox-inner .lb-stage { width: min(980px, 92vw); aspect-ratio: 16 / 10; border-radius: 16px; overflow: hidden; border: 3px solid #FFF; background: #FFF; }
+    .lightbox-inner svg { width: 100%; height: 100%; }
+    .lightbox-cap { color: #FFF; font-size: 0.92rem; font-weight: 700; }
+    .lightbox-close { position: absolute; top: 16px; right: 16px; width: 42px; height: 42px; border-radius: 50%; border: 2px solid #FFF; background: var(--purple); color: #FFF; font-size: 1.4rem; cursor: pointer; }
+    .toast { position: fixed; bottom: 22px; left: 50%; transform: translateX(-50%) translateY(20px); background: var(--purple); color: #FFF; padding: 10px 20px; border-radius: 999px; font-size: 0.86rem; font-weight: 800; opacity: 0; pointer-events: none; transition: all 0.2s; z-index: 90; }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+    @media (max-width: 960px) { .hero-grid, .event-banner, .dropoff-layout, .transit-grid { grid-template-columns: 1fr; } .parking-grid, .quick-grid { grid-template-columns: repeat(2, 1fr); } .qr-banner { grid-template-columns: 1fr; text-align: center; justify-items: center; } .qr-info { align-items: center; } }
+    @media (max-width: 640px) { .nav-links, .brand-divider { display: none; } .parking-grid, .quick-grid, .rail-list, .event-facts { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top"><span class="brand-badge">116全中運</span><span class="brand-divider"></span><span>泰山體育館</span></a>
+      <nav class="nav-links" aria-label="快速導覽">
+        <a href="#info">活動資訊</a><a href="#dropoff">臨時上下車點</a><a href="#parking">停車場導航</a><a href="#transit">大眾運輸</a><a href="#qr">QR Code</a>
+      </nav>
+      <a class="nav-cta" href="https://www.google.com/maps/dir/?api=1&destination=%E6%96%B0%E5%8C%97%E5%B8%82%E6%B3%B0%E5%B1%B1%E9%AB%94%E8%82%B2%E9%A4%A8%20%E6%96%B0%E5%8C%97%E5%B8%82%E6%B3%B0%E5%B1%B1%E5%8D%80%E5%85%AC%E5%9C%92%E8%B7%AF54%E8%99%9F" target="_blank" rel="noopener noreferrer">導航至場館 →</a>
+    </div>
+  </header>
+  <section id="top" class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow"><span class="eyebrow-badge">116</span>116年全國中等學校運動會｜新之所向</div>
+        <h1>武術<br /><span class="hl">場館交通指南</span></h1>
+        <p class="hero-sub">活動地點位於<strong>新北市泰山體育館</strong>。提供競賽日期、選手與大客車臨時停靠區、周邊停車場導航與大眾運輸指引。</p>
+        <div class="meta-pills">
+          <span class="pill pill-purple">大會日期：116年4月17日（六）～ 4月22日（四）</span>
+          <span class="pill pill-pink">武術：3月29日～4月2日</span>
+        </div>
+        <div class="address-row"><span>📍 <strong>新北市泰山區公園路54號</strong></span><button class="copy-btn" type="button" data-copy="新北市泰山區公園路54號">複製地址</button></div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://www.google.com/maps/dir/?api=1&destination=%E6%96%B0%E5%8C%97%E5%B8%82%E6%B3%B0%E5%B1%B1%E9%AB%94%E8%82%B2%E9%A4%A8%20%E6%96%B0%E5%8C%97%E5%B8%82%E6%B3%B0%E5%B1%B1%E5%8D%80%E5%85%AC%E5%9C%92%E8%B7%AF54%E8%99%9F" target="_blank" rel="noopener noreferrer">Google Maps 導航到會場</a>
+          <a class="btn btn-outline" href="#dropoff">臨時上下車點</a><a class="btn btn-outline" href="#parking">周邊停車場</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg">
+          <defs><linearGradient id="heroBg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#5B1E82"/><stop offset="55%" stop-color="#8131B0"/><stop offset="100%" stop-color="#A84CE0"/></linearGradient></defs>
+          <rect width="800" height="500" fill="url(#heroBg)"/>
+          <g transform="translate(470,120)"><rect width="265" height="255" rx="26" fill="#FFFFFF" opacity="0.14"/><circle cx="132" cy="102" r="64" fill="#FFE600"/><text x="132" y="116" text-anchor="middle" fill="#271538" font-size="36" font-weight="900">武術</text><rect x="34" y="186" width="197" height="42" rx="21" fill="#62EBFF"/><text x="132" y="213" text-anchor="middle" fill="#271538" font-size="18" font-weight="900">泰山體育館</text></g>
+          <g transform="translate(54,118)"><rect width="150" height="34" rx="17" fill="#FFE600"/><text x="75" y="23" text-anchor="middle" fill="#271538" font-size="15" font-weight="900">3.29 - 4.2</text><text y="102" fill="#FFFFFF" font-size="54" font-weight="900">新之所向</text><text y="146" fill="#FF9AC3" font-size="24" font-weight="900">116年全國中等學校運動會</text><text y="190" fill="#62EBFF" font-size="20" font-weight="800">武術｜泰山體育館</text></g>
+        </svg>
+      </div>
+    </div>
+  </section>
+  <div class="container quick-strip">
+    <div class="quick-grid">
+      <a class="quick-tile" href="#info"><span class="tile-icon" style="background:var(--purple-soft);color:var(--purple);">📅</span><div><div class="tile-title">競賽日期</div><div class="tile-desc">3月29日～4月2日</div></div></a>
+      <a class="quick-tile" href="#dropoff"><span class="tile-icon" style="background:var(--pink-soft);color:var(--pink-deep);">📍</span><div><div class="tile-title">臨時上下車點</div><div class="tile-desc">公園路54號臨停</div></div></a>
+      <a class="quick-tile" href="#parking"><span class="tile-icon" style="background:var(--yellow-soft);color:#7C5B00;">🅿️</span><div><div class="tile-title">停車場導航</div><div class="tile-desc">P1–P4・工作車</div></div></a>
+      <a class="quick-tile" href="#transit"><span class="tile-icon" style="background:var(--cyan-soft);color:var(--cyan-deep);">🚆</span><div><div class="tile-title">大眾運輸</div><div class="tile-desc">機捷A5/A6・2站公車</div></div></a>
+    </div>
+  </div>
+  <main class="container">
+    <section id="info">
+      <div class="section-head"><div><span class="section-tag">EVENT OVERVIEW</span><h2>活動基本資訊</h2></div></div>
+      <article class="card event-banner">
+        <div><span class="pill pill-purple">武術競賽項目</span><h3>新北市泰山體育館</h3><div class="event-date-lg">116 年 3 月 29 日（星期一）至 4 月 2 日（星期五），計 5 日</div><p style="margin:0;color:var(--muted);">地點：<strong>新北市泰山區公園路54號</strong></p></div>
+        <div class="event-facts">
+          <div class="fact-box"><div class="fact-label">競賽天數</div><div class="fact-val">計 5 日</div></div>
+          <div class="fact-box"><div class="fact-label">單日預估車旅次</div><div class="fact-val">汽車440・機車220</div></div>
+          <div class="fact-box"><div class="fact-label">場館類型</div><div class="fact-val">室內體育館</div></div>
+          <div class="fact-box"><div class="fact-label">建議方式</div><div class="fact-val">優先搭乘大眾運輸</div></div>
+        </div>
+      </article>
+    </section>
+    <section id="dropoff">
+      <div class="section-head"><div><span class="section-tag">DROP-OFF ZONES &amp; MAP</span><h2>臨時上下車點與周邊示意圖</h2></div></div>
+      <div class="dropoff-layout">
+        <div class="card dropoff-map-card">
+          <div class="diagram-stage" data-lightbox-stage="taishan-map" data-caption="新北市泰山體育館周邊示意圖">
+            <svg viewBox="0 0 1200 750" xmlns="http://www.w3.org/2000/svg">
+              <rect width="1200" height="750" fill="#F6F1FC"/>
+              <line x1="0" y1="220" x2="1200" y2="220" stroke="#E0D6EC" stroke-width="48"/><text x="220" y="227" fill="#5C4B6E" font-size="22" font-weight="900">泰林路二段</text>
+              <line x1="0" y1="590" x2="1200" y2="590" stroke="#E0D6EC" stroke-width="48"/><text x="220" y="598" fill="#271538" font-size="24" font-weight="900">公園路／明志路一段</text>
+              <line x1="680" y1="0" x2="680" y2="750" stroke="#E0D6EC" stroke-width="38"/><text x="680" y="370" text-anchor="middle" fill="#271538" font-size="21" font-weight="900" transform="rotate(-90 680 370)">明志路一段</text>
+              <line x1="360" y1="566" x2="610" y2="566" stroke="#E11D74" stroke-width="18" stroke-linecap="round"/>
+              <rect x="345" y="420" width="270" height="110" rx="20" fill="#8131B0" stroke="#FFE600" stroke-width="5"/><text x="480" y="478" text-anchor="middle" fill="#FFFFFF" font-size="24" font-weight="900">泰山體育館</text>
+              <a class="pin-link" href="https://www.google.com/maps/dir/?api=1&destination=%E5%85%AC%E5%9C%92%E8%B7%AF%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%B3%B0%E5%B1%B1%E5%8D%80" target="_blank" rel="noopener noreferrer"><g transform="translate(620, 465)"><circle r="28" fill="#8131B0" stroke="#FFE600" stroke-width="4.5"/><text y="8" text-anchor="middle" fill="#FFFFFF" font-size="22" font-weight="900">P1</text></g></a><a class="pin-link" href="https://www.google.com/maps/dir/?api=1&destination=%E6%B3%B0%E5%B1%B1%E5%8D%80%E7%BE%A9%E5%AD%B8%E7%AB%8B%E9%AB%94%E5%81%9C%E8%BB%8A%E5%A0%B4" target="_blank" rel="noopener noreferrer"><g transform="translate(250, 640)"><circle r="28" fill="#8131B0" stroke="#FFE600" stroke-width="4.5"/><text y="8" text-anchor="middle" fill="#FFFFFF" font-size="22" font-weight="900">P2</text></g></a><a class="pin-link" href="https://www.google.com/maps/dir/?api=1&destination=Times%E6%B3%B0%E5%B1%B1%E4%BB%81%E6%AD%A6%E8%A1%97%E5%81%9C%E8%BB%8A%E5%A0%B4" target="_blank" rel="noopener noreferrer"><g transform="translate(830, 510)"><circle r="28" fill="#8131B0" stroke="#FFE600" stroke-width="4.5"/><text y="8" text-anchor="middle" fill="#FFFFFF" font-size="22" font-weight="900">P3</text></g></a><a class="pin-link" href="https://www.google.com/maps/dir/?api=1&destination=%E5%98%9F%E5%98%9F%E6%88%BF%20%E6%B3%B0%E5%B1%B1%E6%B3%B0%E6%9E%97%E7%AB%99" target="_blank" rel="noopener noreferrer"><g transform="translate(960, 210)"><circle r="28" fill="#007A94" stroke="#62EBFF" stroke-width="4.5"/><text y="8" text-anchor="middle" fill="#FFFFFF" font-size="22" font-weight="900">P4</text></g></a>
+            </svg>
+            <span class="zoom-hint">點擊 P 點導航／點擊地圖放大</span>
+          </div>
+          <div class="photo-caption"><span><strong>臨時上下車區</strong>・<strong>P 點停車場</strong></span><span class="pill pill-pink">即停即離</span></div>
+        </div>
+        <div class="dropoff-list">
+          <article class="card dropoff-item"><div class="dropoff-header"><span class="pill pill-pink">主要上下車點</span><span class="pill pill-purple">選手／大客車</span></div><h3 class="dropoff-title">公園路54號 場館前安全臨停區</h3><p class="dropoff-desc">選手搭乘小客車或大客車可於場館前安全臨停區上下車後步行入館。</p><div><a class="btn btn-primary btn-sm" href="https://www.google.com/maps/dir/?api=1&destination=%E6%96%B0%E5%8C%97%E5%B8%82%E6%B3%B0%E5%B1%B1%E9%AB%94%E8%82%B2%E9%A4%A8%20%E6%96%B0%E5%8C%97%E5%B8%82%E6%B3%B0%E5%B1%B1%E5%8D%80%E5%85%AC%E5%9C%92%E8%B7%AF54%E8%99%9F" target="_blank" rel="noopener noreferrer">開啟 Google Maps 導航 →</a></div></article>
+          <article class="card dropoff-item secondary"><div class="dropoff-header"><span class="pill pill-purple">工作車停等</span><span class="pill pill-cyan">指定出入口</span></div><h3 class="dropoff-title">工作車停等位置</h3><p class="dropoff-desc">由公園路54號指定出入口進入場館指定位置停放工作車輛。</p></article>
+          <div class="notice-box"><strong>小提醒：</strong>管制疏導重點路段為公園路、明志路及全興路周邊路口，請配合現場引導即停即離。</div>
+        </div>
+      </div>
+    </section>
+    <section id="parking">
+      <div class="section-head"><div><span class="section-tag">PARKING &amp; NAVIGATION</span><h2>停車場資訊與 Google Maps 導航</h2></div></div>
+      <div class="filter-bar">
+        <button class="filter-tab active" type="button" data-filter="all">全部 (4)</button>
+        <button class="filter-tab" type="button" data-filter="public">鄰近民眾 (3)</button>
+        <button class="filter-tab" type="button" data-filter="vip">工作車／外圍 (1)</button>
+      </div>
+      <div class="parking-grid"><article class="card park-card" data-category="public"><div class="park-top"><h3 class="park-name">公園路停車場</h3><span class="park-code ">P1</span></div><div class="park-specs"><span class="pill pill-cyan">100公尺</span><span class="pill pill-purple">汽車 64 輛</span></div><p class="park-addr">距離會場約 100 公尺，步行可達。</p><div class="park-footer"><a class="btn btn-primary btn-sm" href="https://www.google.com/maps/dir/?api=1&destination=%E5%85%AC%E5%9C%92%E8%B7%AF%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%B3%B0%E5%B1%B1%E5%8D%80" target="_blank" rel="noopener noreferrer">Google Maps 導航 →</a></div></article><article class="card park-card" data-category="public"><div class="park-top"><h3 class="park-name">泰山區義學立體停車場</h3><span class="park-code ">P2</span></div><div class="park-specs"><span class="pill pill-cyan">900公尺</span><span class="pill pill-yellow">汽車 566 輛</span></div><p class="park-addr">距離會場約 900 公尺，大型停車備援。</p><div class="park-footer"><a class="btn btn-primary btn-sm" href="https://www.google.com/maps/dir/?api=1&destination=%E6%B3%B0%E5%B1%B1%E5%8D%80%E7%BE%A9%E5%AD%B8%E7%AB%8B%E9%AB%94%E5%81%9C%E8%BB%8A%E5%A0%B4" target="_blank" rel="noopener noreferrer">Google Maps 導航 →</a></div></article><article class="card park-card" data-category="vip"><div class="park-top"><h3 class="park-name">Times泰山仁武街停車場</h3><span class="park-code vip">P3</span></div><div class="park-specs"><span class="pill pill-cyan">1公里</span><span class="pill pill-pink">汽車 23 輛</span></div><p class="park-addr">距離會場約 1 公里，外圍補充車位。</p><div class="park-footer"><a class="btn btn-primary btn-sm" href="https://www.google.com/maps/dir/?api=1&destination=Times%E6%B3%B0%E5%B1%B1%E4%BB%81%E6%AD%A6%E8%A1%97%E5%81%9C%E8%BB%8A%E5%A0%B4" target="_blank" rel="noopener noreferrer">Google Maps 導航 →</a></div></article><article class="card park-card" data-category="outer"><div class="park-top"><h3 class="park-name">嘟嘟房_泰山泰林站</h3><span class="park-code ">P4</span></div><div class="park-specs"><span class="pill pill-cyan">1.3公里</span><span class="pill pill-purple">汽車 73 輛</span></div><p class="park-addr">距離會場約 1.3 公里，外圍備援車位。</p><div class="park-footer"><a class="btn btn-primary btn-sm" href="https://www.google.com/maps/dir/?api=1&destination=%E5%98%9F%E5%98%9F%E6%88%BF%20%E6%B3%B0%E5%B1%B1%E6%B3%B0%E6%9E%97%E7%AB%99" target="_blank" rel="noopener noreferrer">Google Maps 導航 →</a></div></article></div>
+    </section>
+    <section id="transit">
+      <div class="section-head"><div><span class="section-tag">PUBLIC TRANSIT</span><h2>大眾運輸與自行開車</h2></div></div>
+      <div class="transit-grid">
+        <div class="card">
+          <div class="rail-list"><div class="rail-card cyan"><div class="rail-title">桃園機場捷運</div><div class="rail-name">A5 泰山站</div><div class="rail-desc">轉乘公車或步行前往泰山體育館。</div></div><div class="rail-card "><div class="rail-title">桃園機場捷運</div><div class="rail-name">A6 泰山貴和站</div><div class="rail-desc">轉乘公車或步行前往泰山體育館。</div></div></div>
+          <h3 style="margin:6px 0 6px;font-size:1.02rem;">周邊公車站與行經路線</h3>
+          <div style="overflow-x:auto;"><table class="bus-table"><thead><tr><th>站名</th><th>距離</th><th>行經路線</th></tr></thead><tbody><tr><td><strong>同榮里</strong></td><td style="white-space:nowrap;">500公尺</td><td><div class="bus-chips"><span class="bus-chip">637</span><span class="bus-chip">638</span><span class="bus-chip">638副線</span><span class="bus-chip">797</span><span class="bus-chip">801</span><span class="bus-chip">858</span><span class="bus-chip">880</span></div></td></tr><tr><td><strong>泰山高中／明志路</strong></td><td style="white-space:nowrap;">250公尺</td><td><div class="bus-chips"><span class="bus-chip">579</span><span class="bus-chip">637</span><span class="bus-chip">638</span><span class="bus-chip">758</span><span class="bus-chip">797</span><span class="bus-chip">801</span><span class="bus-chip">858</span><span class="bus-chip">880</span><span class="bus-chip">893</span><span class="bus-chip">898</span></div></td></tr></tbody></table></div>
+        </div>
+        <div class="card">
+          <span class="section-tag">DRIVING ROUTES</span>
+          <h3 style="margin:2px 0 8px;font-size:1.15rem;">自行開車建議路線</h3>
+          <ul class="route-list"><li><strong style="color:var(--purple-deep);display:block;margin-bottom:4px;">國道一號</strong>五股交流道 → 台65線下泰山／新莊出口 → 新五路或明志路 → 公園路</li><li><strong style="color:var(--purple-deep);display:block;margin-bottom:4px;">國道三號</strong>土城交流道 → 台65線 → 泰山公園路</li></ul>
+          <div style="margin-top:18px;"><a class="btn btn-primary btn-sm" style="width:100%;" href="https://www.google.com/maps/dir/?api=1&destination=%E6%96%B0%E5%8C%97%E5%B8%82%E6%B3%B0%E5%B1%B1%E9%AB%94%E8%82%B2%E9%A4%A8%20%E6%96%B0%E5%8C%97%E5%B8%82%E6%B3%B0%E5%B1%B1%E5%8D%80%E5%85%AC%E5%9C%92%E8%B7%AF54%E8%99%9F" target="_blank" rel="noopener noreferrer">開啟 Google Maps 規劃行車路線 →</a></div>
+        </div>
+      </div>
+    </section>
+    <section id="qr">
+      <div class="qr-banner">
+        <div class="qr-info"><span class="section-tag" style="margin:0;">SHARE &amp; SCAN</span><h2 style="margin:0;">手機掃描開啟本網站</h2><p class="section-note" style="margin:0;">方便列印張貼於活動現場或群組分享。</p><div class="qr-url">https://sport116ntpc.com/taishan-wushu-traffic/</div></div>
+        <div class="qr-frame"><svg viewBox="0 0 120 120" width="172" height="172"><rect width="120" height="120" fill="#FFFFFF"/><rect x="8" y="8" width="30" height="30" rx="4" fill="none" stroke="#8131B0" stroke-width="6"/><rect x="82" y="8" width="30" height="30" rx="4" fill="none" stroke="#8131B0" stroke-width="6"/><rect x="8" y="82" width="30" height="30" rx="4" fill="none" stroke="#8131B0" stroke-width="6"/><rect x="56" y="48" width="16" height="16" rx="3" fill="#D4206E"/></svg></div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;">
+      <div><span class="footer-brand">116年全中運・新之所向</span></div>
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <a href="https://sport116ntpc.com/" target="_blank" rel="noopener noreferrer">116年全中運官方網站</a><span>｜</span><a href="https://www.ntpc.gov.tw/" target="_blank" rel="noopener noreferrer">新北市政府官方網站</a>
+      </div>
+    </div>
+  </footer>
+  <div class="lightbox" id="lightbox"><button class="lightbox-close" type="button" id="lightboxClose">×</button><div class="lightbox-inner"><div class="lb-stage" id="lbStage"></div><div class="lightbox-cap" id="lightboxCap"></div></div></div>
+  <div class="toast" id="toast"></div>
+  <script>
+    const toastEl = document.getElementById('toast');
+    let toastTimer;
+    function showToast(msg) { toastEl.textContent = msg; toastEl.classList.add('show'); clearTimeout(toastTimer); toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2200); }
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const text = btn.getAttribute('data-copy');
+      const ta = document.createElement('textarea'); ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); showToast('已複製地址：' + text); } catch (e) { showToast('請手動複製地址：' + text); }
+      ta.remove();
+    }));
+    const tabs = document.querySelectorAll('.filter-tab');
+    const cards = document.querySelectorAll('.park-card');
+    tabs.forEach(tab => tab.addEventListener('click', () => {
+      tabs.forEach(t => t.classList.remove('active')); tab.classList.add('active');
+      const filter = tab.getAttribute('data-filter');
+      cards.forEach(card => card.classList.toggle('hidden', !(filter === 'all' || card.getAttribute('data-category') === filter)));
+    }));
+    const lb = document.getElementById('lightbox'), lbStage = document.getElementById('lbStage'), lbCap = document.getElementById('lightboxCap'), lbClose = document.getElementById('lightboxClose');
+    function closeLb() { lb.classList.remove('open'); lbStage.innerHTML = ''; }
+    document.querySelectorAll('[data-lightbox-stage]').forEach(stage => stage.addEventListener('click', e => {
+      if (e.target.closest('a.pin-link')) return;
+      lbStage.innerHTML = '';
+      const svg = stage.querySelector('svg'); if (svg) lbStage.appendChild(svg.cloneNode(true));
+      lbCap.textContent = stage.getAttribute('data-caption') || ''; lb.classList.add('open');
+    }));
+    lbClose.addEventListener('click', closeLb);
+    lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
+</script>
+</body>
+</html>

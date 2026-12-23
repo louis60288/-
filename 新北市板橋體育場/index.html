@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light only" />
+  <title>田徑 場館交通指南｜116年全國中等學校運動會・新之所向</title>
+  <meta name="description" content="116年全國中等學校運動會「新之所向」新北市板橋體育場交通指南：活動時間、臨時上下車點、周邊停車場與 Google Maps 導航、大眾運輸。" />
+  <meta name="theme-color" content="#8131B0" />
+  <style>
+    :root {
+      color-scheme: light only;
+      --purple: #8131B0;
+      --purple-deep: #5B1E82;
+      --purple-soft: #F3E9FB;
+      --purple-tint: #FAF6FE;
+      --purple-border: #E4D2F2;
+      --pink: #FF9AC3;
+      --pink-deep: #D4206E;
+      --pink-soft: #FFF0F6;
+      --yellow: #FFE600;
+      --yellow-soft: #FFFBE0;
+      --cyan: #62EBFF;
+      --cyan-deep: #007A94;
+      --cyan-soft: #E8FBFF;
+      --white: #FFFFFF;
+      --bg: #FFFFFF;
+      --ink: #271538;
+      --muted: #5C4B6E;
+      --subtle: #7A698C;
+      --radius: 20px;
+      --radius-sm: 12px;
+      --shadow-sm: 0 4px 14px rgba(129, 49, 176, 0.08);
+      --shadow-md: 0 12px 30px rgba(129, 49, 176, 0.11);
+      --shadow-lg: 0 20px 44px rgba(129, 49, 176, 0.16);
+      --maxw: 1120px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; background: #FFFFFF; }
+    body {
+      margin: 0;
+      font-family: "Noto Sans TC", "PingFang TC", "Hiragino Sans GB", "Microsoft JhengHei", system-ui, -apple-system, sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 92% 16%, rgba(255, 154, 195, 0.16), transparent 34%),
+        radial-gradient(circle at 6% 42%, rgba(98, 235, 255, 0.14), transparent 30%),
+        linear-gradient(180deg, #FFFFFF 0%, #FAF7FD 48%, #FFFFFF 100%);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    img, svg { max-width: 100%; display: block; }
+    a { color: inherit; }
+    .container { width: min(100% - 32px, var(--maxw)); margin-inline: auto; }
+    .topbar {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+      border-bottom: 2px solid var(--purple-border);
+      box-shadow: 0 2px 14px rgba(129, 49, 176, 0.06);
+    }
+    .topbar-inner { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 0; }
+    .brand { display: flex; align-items: center; gap: 8px; text-decoration: none; color: var(--purple-deep); font-weight: 900; font-size: 0.96rem; white-space: nowrap; flex-shrink: 0; }
+    .brand-badge { display: inline-flex; align-items: center; justify-content: center; background: var(--purple); color: #FFFFFF; font-weight: 900; font-size: 0.8rem; padding: 3px 9px; border-radius: 999px; letter-spacing: 0.03em; }
+    .brand-divider { width: 1.5px; height: 18px; background: var(--purple-border); }
+    .nav-links { display: flex; align-items: center; gap: 4px; overflow-x: auto; scrollbar-width: none; }
+    .nav-links::-webkit-scrollbar { display: none; }
+    .nav-links a { text-decoration: none; color: var(--muted); font-size: 0.86rem; font-weight: 700; padding: 7px 12px; border-radius: 999px; white-space: nowrap; transition: background 0.16s, color 0.16s; }
+    .nav-links a:hover { background: var(--purple-soft); color: var(--purple); }
+    .nav-cta { display: inline-flex; align-items: center; gap: 6px; background: var(--purple); color: #FFFFFF; font-weight: 800; font-size: 0.84rem; padding: 8px 16px; border-radius: 999px; text-decoration: none; white-space: nowrap; flex-shrink: 0; box-shadow: 0 4px 12px rgba(129, 49, 176, 0.28); transition: transform 0.15s, background 0.15s; }
+    .nav-cta:hover { background: var(--purple-deep); transform: translateY(-1px); }
+    .hero {
+      padding: 46px 0 48px;
+      background:
+        radial-gradient(circle at 86% 24%, rgba(129, 49, 176, 0.11), transparent 40%),
+        radial-gradient(circle at 12% 80%, rgba(255, 154, 195, 0.18), transparent 36%),
+        #FFFFFF;
+      border-bottom: 1px solid var(--purple-border);
+    }
+    .hero-grid { display: grid; grid-template-columns: 1.06fr 0.94fr; gap: 32px; align-items: center; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 8px; padding: 5px 14px; border-radius: 999px; background: var(--purple-soft); border: 1.5px solid var(--purple-border); color: var(--purple-deep); font-size: 0.82rem; font-weight: 800; margin-bottom: 14px; }
+    .eyebrow-badge { background: var(--purple); color: #FFFFFF; font-size: 0.72rem; font-weight: 900; padding: 1px 8px; border-radius: 999px; }
+    .hero h1 { margin: 0 0 12px; font-size: clamp(2rem, 4.2vw, 3.1rem); line-height: 1.18; letter-spacing: -0.02em; font-weight: 900; color: var(--ink); }
+    .hero h1 .hl { color: var(--purple); }
+    .hero-sub { margin: 0 0 18px; color: var(--muted); font-size: 1rem; max-width: 530px; }
+    .meta-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .address-row { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 10px; background: var(--purple-tint); border: 1.5px solid var(--purple-border); border-radius: 14px; padding: 9px 14px; margin-bottom: 22px; font-size: 0.94rem; color: var(--ink); }
+    .copy-btn { appearance: none; border: 1.5px solid var(--purple); background: #FFFFFF; color: var(--purple); font: inherit; font-size: 0.76rem; font-weight: 800; padding: 4px 10px; border-radius: 8px; cursor: pointer; transition: all 0.15s; }
+    .copy-btn:hover { background: var(--purple); color: #FFFFFF; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .hero-art { border-radius: 24px; overflow: hidden; border: 3px solid var(--purple); box-shadow: 0 18px 36px rgba(129, 49, 176, 0.2); aspect-ratio: 16 / 10; background: linear-gradient(135deg, #6E259B 0%, #8131B0 55%, #A34BE0 100%); }
+    .hero-art svg { width: 100%; height: 100%; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 7px; font-weight: 800; font-size: 0.92rem; padding: 11px 20px; border-radius: 12px; text-decoration: none; border: 2px solid transparent; cursor: pointer; transition: transform 0.14s, background 0.14s, box-shadow 0.14s; }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary { background: var(--purple); color: #FFFFFF; box-shadow: 0 6px 18px rgba(129, 49, 176, 0.28); }
+    .btn-primary:hover { background: var(--purple-deep); }
+    .btn-outline { background: #FFFFFF; color: var(--purple); border-color: var(--purple-border); }
+    .btn-outline:hover { background: var(--purple-soft); border-color: var(--purple); }
+    .btn-sm { padding: 9px 14px; font-size: 0.85rem; border-radius: 10px; }
+    .quick-strip { padding: 24px 0 0; }
+    .quick-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+    .quick-tile { background: #FFFFFF; border: 1.5px solid var(--purple-border); border-radius: 16px; padding: 14px 16px; text-decoration: none; box-shadow: var(--shadow-sm); display: flex; align-items: center; gap: 12px; transition: transform 0.15s, border-color 0.15s, box-shadow 0.15s; }
+    .quick-tile:hover { transform: translateY(-2px); border-color: var(--purple); box-shadow: var(--shadow-md); }
+    .tile-icon { width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; flex-shrink: 0; }
+    .tile-title { font-weight: 900; font-size: 0.94rem; color: var(--ink); }
+    .tile-desc { font-size: 0.77rem; color: var(--subtle); }
+    section { padding: 52px 0 4px; }
+    .section-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 22px; }
+    .section-tag { display: inline-block; font-size: 0.74rem; font-weight: 900; letter-spacing: 0.08em; text-transform: uppercase; color: var(--purple); background: var(--purple-soft); padding: 4px 12px; border-radius: 999px; margin-bottom: 8px; }
+    h2 { margin: 0; font-size: clamp(1.5rem, 2.8vw, 2rem); color: var(--ink); line-height: 1.25; font-weight: 900; }
+    .section-note { margin: 5px 0 0; color: var(--muted); font-size: 0.93rem; }
+    .card { background: #FFFFFF; border: 1.5px solid var(--purple-border); border-radius: var(--radius); box-shadow: var(--shadow-sm); padding: 22px; }
+    .pill { display: inline-flex; align-items: center; font-size: 0.75rem; font-weight: 800; padding: 3px 10px; border-radius: 999px; white-space: nowrap; }
+    .pill-pink { background: var(--pink-soft); color: var(--pink-deep); }
+    .pill-purple { background: var(--purple-soft); color: var(--purple); }
+    .pill-yellow { background: var(--yellow-soft); color: #7C5B00; }
+    .pill-cyan { background: var(--cyan-soft); color: var(--cyan-deep); }
+    .event-banner {
+      display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 24px; align-items: center;
+      border-left: 6px solid var(--purple);
+      background: radial-gradient(circle at 95% 20%, rgba(255, 230, 0, 0.16), transparent 40%), linear-gradient(135deg, #FFFFFF 0%, var(--purple-tint) 100%);
+      padding: 28px 30px; box-shadow: var(--shadow-md);
+    }
+    .event-banner h3 { margin: 8px 0 6px; font-size: clamp(1.35rem, 2.2vw, 1.75rem); font-weight: 900; color: var(--ink); }
+    .event-date-lg { font-size: 1.05rem; font-weight: 900; color: var(--purple); font-variant-numeric: tabular-nums; margin-bottom: 6px; }
+    .event-facts { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .fact-box { background: #FFFFFF; border: 1.5px solid var(--purple-border); border-radius: 14px; padding: 14px 16px; }
+    .fact-label { font-size: 0.74rem; font-weight: 800; color: var(--subtle); }
+    .fact-val { font-size: 0.98rem; font-weight: 900; color: var(--purple-deep); margin-top: 2px; }
+    .dropoff-layout { display: grid; grid-template-columns: 1.16fr 0.84fr; gap: 18px; align-items: stretch; }
+    .dropoff-map-card { padding: 0; overflow: hidden; display: flex; flex-direction: column; border: 2px solid var(--purple-border); box-shadow: var(--shadow-md); }
+    .diagram-stage { position: relative; width: 100%; aspect-ratio: 16 / 10; background: #F4EFFB; overflow: hidden; cursor: zoom-in; flex: 1; }
+    .diagram-stage svg { width: 100%; height: 100%; display: block; }
+    .diagram-stage a.pin-link { cursor: pointer; }
+    .diagram-stage a.pin-link:hover .pin-shape { filter: brightness(1.08); }
+    .zoom-hint { position: absolute; right: 12px; bottom: 12px; background: rgba(129, 49, 176, 0.92); color: #FFFFFF; font-size: 0.74rem; font-weight: 800; padding: 5px 11px; border-radius: 999px; pointer-events: none; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.14); }
+    .photo-caption { padding: 13px 18px; font-size: 0.86rem; color: var(--muted); border-top: 1px solid var(--purple-border); display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; background: #FFFFFF; }
+    .dropoff-list { display: flex; flex-direction: column; gap: 14px; }
+    .dropoff-item { border-left: 5px solid var(--pink-deep); display: flex; flex-direction: column; gap: 10px; padding: 18px 20px; }
+    .dropoff-item.secondary { border-left-color: var(--purple); }
+    .dropoff-header { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+    .dropoff-title { margin: 0; font-size: 1.04rem; font-weight: 900; color: var(--ink); }
+    .dropoff-desc { margin: 0; font-size: 0.88rem; color: var(--muted); }
+    .notice-box { background: var(--purple-tint); border: 1.5px solid var(--purple-border); color: var(--purple-deep); border-radius: 14px; padding: 13px 16px; font-size: 0.86rem; margin-top: auto; }
+    .filter-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+    .filter-tab { appearance: none; border: 1.5px solid var(--purple-border); background: #FFFFFF; color: var(--muted); font: inherit; font-size: 0.87rem; font-weight: 800; padding: 8px 16px; border-radius: 999px; cursor: pointer; transition: all 0.15s; }
+    .filter-tab:hover { border-color: var(--purple); color: var(--purple); background: var(--purple-tint); }
+    .filter-tab.active { background: var(--purple); color: #FFFFFF; border-color: var(--purple); box-shadow: 0 4px 12px rgba(129, 49, 176, 0.25); }
+    .parking-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; }
+    .park-card { display: flex; flex-direction: column; gap: 10px; padding: 19px; transition: transform 0.15s, border-color 0.15s, box-shadow 0.15s; }
+    .park-card:hover { transform: translateY(-2px); border-color: var(--purple); box-shadow: var(--shadow-md); }
+    .park-card.hidden { display: none; }
+    .park-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+    .park-code { display: inline-grid; place-items: center; min-width: 44px; height: 36px; padding: 0 10px; border-radius: 10px; background: var(--purple); color: #FFFFFF; font-weight: 900; font-size: 0.88rem; flex-shrink: 0; }
+    .park-code.vip { background: var(--pink-deep); }
+    .park-name { margin: 0; font-size: 1.02rem; font-weight: 900; color: var(--ink); line-height: 1.3; }
+    .park-specs { display: flex; flex-wrap: wrap; gap: 6px; font-variant-numeric: tabular-nums; }
+    .park-addr { font-size: 0.85rem; color: var(--muted); margin: 0; }
+    .park-footer { margin-top: auto; padding-top: 4px; }
+    .park-footer .btn { width: 100%; }
+    .transit-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 18px; align-items: start; }
+    .rail-list { display: grid; grid-template-columns: 1fr; gap: 12px; margin-bottom: 18px; }
+    .rail-card { background: linear-gradient(135deg, var(--purple-tint), #FFFFFF); border: 1.5px solid var(--purple-border); border-left: 5px solid var(--purple); border-radius: 14px; padding: 13px 15px; }
+    .rail-card.cyan { border-left-color: var(--cyan-deep); background: linear-gradient(135deg, var(--cyan-soft), #FFFFFF); }
+    .rail-title { font-size: 0.82rem; font-weight: 900; color: var(--purple-deep); }
+    .rail-name { font-size: 1.02rem; font-weight: 900; color: var(--ink); margin: 2px 0; }
+    .rail-desc { font-size: 0.84rem; color: var(--muted); line-height: 1.5; }
+    .bus-table { width: 100%; border-collapse: collapse; font-size: 0.87rem; margin-top: 8px; }
+    .bus-table th, .bus-table td { text-align: left; padding: 11px 8px; border-bottom: 1px solid var(--purple-border); vertical-align: top; }
+    .bus-table th { font-size: 0.78rem; color: var(--purple-deep); font-weight: 800; background: var(--purple-tint); }
+    .bus-chips { display: flex; flex-wrap: wrap; gap: 5px; }
+    .bus-chip { display: inline-block; background: var(--purple-soft); color: var(--purple-deep); font-weight: 800; font-size: 0.76rem; padding: 2px 8px; border-radius: 6px; white-space: nowrap; }
+    .route-list { margin: 8px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 0.88rem; color: var(--muted); }
+    .route-list li { background: var(--purple-tint); border: 1px solid var(--purple-border); border-radius: 12px; padding: 11px 14px; }
+    .qr-banner {
+      background:
+        radial-gradient(circle at 88% 22%, rgba(255, 154, 195, 0.25), transparent 42%),
+        radial-gradient(circle at 12% 82%, rgba(98, 235, 255, 0.22), transparent 40%),
+        linear-gradient(135deg, var(--purple-tint) 0%, #FFFFFF 55%, var(--purple-soft) 100%);
+      border: 2px solid var(--purple); border-radius: 24px; box-shadow: var(--shadow-lg);
+      padding: 34px 36px; display: grid; grid-template-columns: 1fr auto; gap: 28px; align-items: center;
+    }
+    .qr-info { display: flex; flex-direction: column; gap: 10px; align-items: flex-start; }
+    .qr-url { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.84rem; background: #FFFFFF; border: 1.5px solid var(--purple-border); padding: 7px 14px; border-radius: 10px; word-break: break-all; color: var(--purple); font-weight: 700; }
+    .qr-frame { background: #FFFFFF; padding: 14px; border-radius: 18px; border: 2.5px solid var(--purple); box-shadow: 0 12px 26px rgba(129, 49, 176, 0.16); width: 204px; height: 204px; display: grid; place-items: center; }
+    footer { margin-top: 56px; background: linear-gradient(135deg, #6E259B 0%, var(--purple) 60%, #983FD0 100%); color: rgba(255, 255, 255, 0.94); padding: 28px 0 34px; font-size: 0.88rem; border-top: 5px solid var(--yellow); }
+    .footer-brand { background: #FFFFFF; color: var(--purple-deep); font-weight: 900; padding: 6px 14px; border-radius: 10px; display: inline-block; }
+    footer a { color: var(--yellow); text-decoration: none; font-weight: 800; }
+    footer a:hover { text-decoration: underline; }
+    .lightbox { position: fixed; inset: 0; z-index: 100; background: rgba(91, 30, 130, 0.88); display: none; align-items: center; justify-content: center; padding: 20px; backdrop-filter: blur(8px); }
+    .lightbox.open { display: flex; }
+    .lightbox-inner { max-width: min(1040px, 100%); max-height: 92vh; display: flex; flex-direction: column; align-items: center; gap: 10px; }
+    .lightbox-inner .lb-stage { position: relative; width: min(980px, 92vw); aspect-ratio: 16 / 10; border-radius: 16px; overflow: hidden; border: 3px solid #FFFFFF; background: #FFFFFF; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.3); }
+    .lightbox-inner svg { width: 100%; height: 100%; }
+    .lightbox-cap { color: #FFFFFF; font-size: 0.92rem; text-align: center; font-weight: 700; }
+    .lightbox-close { position: absolute; top: 16px; right: 16px; width: 42px; height: 42px; border-radius: 50%; border: 2px solid #FFFFFF; background: var(--purple); color: #FFFFFF; font-size: 1.4rem; cursor: pointer; }
+    .toast { position: fixed; bottom: 22px; left: 50%; transform: translateX(-50%) translateY(20px); background: var(--purple); color: #FFFFFF; padding: 10px 20px; border-radius: 999px; font-size: 0.86rem; font-weight: 800; opacity: 0; pointer-events: none; transition: all 0.2s; z-index: 90; box-shadow: 0 8px 24px rgba(129, 49, 176, 0.32); }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+    @media (max-width: 960px) {
+      .hero-grid, .event-banner, .dropoff-layout, .transit-grid { grid-template-columns: 1fr; }
+      .parking-grid { grid-template-columns: repeat(2, 1fr); }
+      .quick-grid { grid-template-columns: repeat(2, 1fr); }
+      .qr-banner { grid-template-columns: 1fr; text-align: center; justify-items: center; padding: 28px 22px; }
+      .qr-info { align-items: center; }
+    }
+    @media (max-width: 640px) {
+      .container { width: min(100% - 24px, var(--maxw)); }
+      .nav-links, .brand-divider { display: none; }
+      .hero { padding: 30px 0 34px; }
+      .parking-grid, .quick-grid, .event-facts { grid-template-columns: 1fr; }
+      .hero-actions .btn { flex: 1 1 100%; }
+      section { padding: 40px 0 4px; }
+      .bus-table th, .bus-table td { padding: 9px 6px; font-size: 0.82rem; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top">
+        <span class="brand-badge">116全中運</span>
+        <span class="brand-divider"></span>
+        <span>板橋體育場</span>
+      </a>
+      <nav class="nav-links" aria-label="快速導覽">
+        <a href="#info">活動資訊</a>
+        <a href="#dropoff">臨時上下車點</a>
+        <a href="#parking">停車場導航</a>
+        <a href="#transit">大眾運輸</a>
+        <a href="#qr">QR Code</a>
+      </nav>
+      <a class="nav-cta" href="https://www.google.com/maps/dir/?api=1&destination=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E6%BC%A2%E7%94%9F%E6%9D%B1%E8%B7%AF278%E8%99%9F" target="_blank" rel="noopener noreferrer">導航至場館 →</a>
+    </div>
+  </header>
+
+  <section id="top" class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">
+          <span class="eyebrow-badge">116</span>
+          116年全國中等學校運動會｜新之所向
+        </div>
+        <h1>田徑<br /><span class="hl">場館交通指南</span></h1>
+        <p class="hero-sub">
+          活動地點位於<strong>新北市板橋體育場</strong>。以下提供競賽時間、選手與貴賓臨時停靠區、周邊停車場導航與大眾運輸指引。
+        </p>
+        <div class="meta-pills">
+          <span class="pill pill-purple">大會日期：116年4月17日（六）～ 4月22日（四）</span>
+          <span class="pill pill-pink">田徑：4月18日（日）～ 4月22日（四）</span>
+        </div>
+        <div class="address-row">
+          <span>📍 <strong>新北市板橋區漢生東路278號</strong></span>
+          <button class="copy-btn" type="button" data-copy="新北市板橋區漢生東路278號">複製地址</button>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://www.google.com/maps/dir/?api=1&destination=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E6%BC%A2%E7%94%9F%E6%9D%B1%E8%B7%AF278%E8%99%9F" target="_blank" rel="noopener noreferrer">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+            Google Maps 導航到會場
+          </a>
+          <a class="btn btn-outline" href="#dropoff">臨時上下車點</a>
+          <a class="btn btn-outline" href="#parking">周邊停車場</a>
+        </div>
+      </div>
+
+      <div class="hero-art" aria-label="116年全中運新北市板橋體育場主視覺插圖">
+        <svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="heroBg" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#5B1E82"/>
+              <stop offset="55%" stop-color="#8131B0"/>
+              <stop offset="100%" stop-color="#A84CE0"/>
+            </linearGradient>
+            <linearGradient id="trackYellow" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#FFE600"/>
+              <stop offset="100%" stop-color="#FF9AC3"/>
+            </linearGradient>
+          </defs>
+          <rect width="800" height="500" fill="url(#heroBg)"/>
+          <circle cx="710" cy="90" r="170" fill="none" stroke="#62EBFF" stroke-width="28" opacity="0.22"/>
+          <circle cx="710" cy="90" r="115" fill="none" stroke="#FF9AC3" stroke-width="18" opacity="0.32"/>
+          <path d="M-40 430 Q 220 290, 480 390 T 860 280" fill="none" stroke="url(#trackYellow)" stroke-width="14" stroke-linecap="round" opacity="0.9"/>
+          <path d="M-40 462 Q 240 330, 500 422 T 860 322" fill="none" stroke="#62EBFF" stroke-width="7" stroke-linecap="round" opacity="0.65"/>
+          <g transform="translate(465, 138)" opacity="0.96">
+            <rect x="20" y="65" width="210" height="190" rx="18" fill="#FFFFFF" opacity="0.16"/>
+            <path d="M40 120 Q125 45 210 120 L210 250 L40 250 Z" fill="#FAF6FE"/>
+            <rect x="65" y="135" width="120" height="20" rx="10" fill="#8131B0" opacity="0.35"/>
+            <rect x="65" y="166" width="120" height="20" rx="10" fill="#62EBFF" opacity="0.6"/>
+            <rect x="55" y="200" width="140" height="32" rx="16" fill="#FFE600"/>
+            <text x="125" y="221" text-anchor="middle" fill="#271538" font-size="14" font-weight="900" font-family="Noto Sans TC, sans-serif">田徑主場館</text>
+            <polygon points="108,82 125,46 142,82" fill="#FFE600"/>
+          </g>
+          <g transform="translate(52, 118)">
+            <rect x="0" y="0" width="116" height="34" rx="17" fill="#FFE600"/>
+            <text x="58" y="23" text-anchor="middle" fill="#271538" font-size="16" font-weight="900" font-family="Noto Sans TC, sans-serif">4.17 - 4.22</text>
+            <text x="0" y="102" fill="#FFFFFF" font-size="54" font-weight="900" font-family="Noto Sans TC, sans-serif" letter-spacing="2">新之所向</text>
+            <text x="0" y="146" fill="#FF9AC3" font-size="24" font-weight="900" font-family="Noto Sans TC, sans-serif">116年全國中等學校運動會</text>
+            <text x="0" y="190" fill="#62EBFF" font-size="19" font-weight="800" font-family="Noto Sans TC, sans-serif">板橋體育場</text>
+            <rect x="0" y="218" width="210" height="4" rx="2" fill="#FFE600"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <div class="container quick-strip">
+    <div class="quick-grid">
+      <a class="quick-tile" href="#info">
+        <span class="tile-icon" style="background: var(--purple-soft); color: var(--purple);">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        </span>
+        <div>
+          <div class="tile-title">活動時間</div>
+          <div class="tile-desc">4月18日–22日（5日）</div>
+        </div>
+      </a>
+      <a class="quick-tile" href="#dropoff">
+        <span class="tile-icon" style="background: var(--pink-soft); color: var(--pink-deep);">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </span>
+        <div>
+          <div class="tile-title">臨時上下車點</div>
+          <div class="tile-desc">區運路</div>
+        </div>
+      </a>
+      <a class="quick-tile" href="#parking">
+        <span class="tile-icon" style="background: var(--yellow-soft); color: #7C5B00;">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 17V7h4a3 3 0 0 1 0 6H9"/></svg>
+        </span>
+        <div>
+          <div class="tile-title">停車場導航</div>
+          <div class="tile-desc">民眾 P1–P5・工作車</div>
+        </div>
+      </a>
+      <a class="quick-tile" href="#transit">
+        <span class="tile-icon" style="background: var(--cyan-soft); color: var(--cyan-deep);">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="4" y="3" width="16" height="14" rx="2"/><path d="M4 11h16"/><path d="M8 21l2-4"/><path d="M16 21l-2-4"/></svg>
+        </span>
+        <div>
+          <div class="tile-title">大眾運輸</div>
+          <div class="tile-desc">捷運・4 處公車站</div>
+        </div>
+      </a>
+    </div>
+  </div>
+
+  <main class="container">
+    <section id="info">
+      <div class="section-head">
+        <div>
+          <span class="section-tag">EVENT OVERVIEW</span>
+          <h2>活動基本資訊</h2>
+          <p class="section-note">116 年全國中等學校運動會大會日期：116 年 4 月 17 日（六）～ 4 月 22 日（四）</p>
+        </div>
+      </div>
+
+      <article class="card event-banner">
+        <div>
+          <span class="pill pill-purple">競賽項目與日程</span>
+          <h3>田徑</h3>
+          <div class="event-date-lg">田徑：116年4月18日（星期日）至4月22日（星期四），計5日</div>
+          <p style="margin:0;color:var(--muted);font-size:0.94rem;">
+            地點：<strong>新北市板橋體育場</strong>（新北市板橋區漢生東路278號）
+          </p>
+        </div>
+        <div class="event-facts">
+          <div class="fact-box">
+            <div class="fact-label">參賽選手（單日）</div>
+            <div class="fact-val">700–800人次</div>
+          </div>
+          <div class="fact-box">
+            <div class="fact-label">帶隊人員（單日）</div>
+            <div class="fact-val">80–100人次</div>
+          </div>
+          <div class="fact-box">
+            <div class="fact-label">參觀民眾（單日）</div>
+            <div class="fact-val">30,000人次</div>
+          </div>
+          <div class="fact-box">
+            <div class="fact-label">規劃疏散路線</div>
+            <div class="fact-val">共 5 處</div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section id="dropoff">
+      <div class="section-head">
+        <div>
+          <span class="section-tag">DROP-OFF ZONES &amp; MAP</span>
+          <h2>臨時上下車點與周邊示意圖</h2>
+          <p class="section-note">標示會場、主要幹道與周邊 P 點停車場相對位置；點擊 P 點圓標可直接開啟導航，點擊地圖可放大檢視。</p>
+        </div>
+      </div>
+
+      <div class="dropoff-layout">
+        <div class="card dropoff-map-card">
+          <div class="diagram-stage" data-lightbox-stage="venue-map" data-caption="新北市板橋體育場周邊道路、臨停區與停車場相對位置示意圖">
+            <svg viewBox="0 0 1200 750" xmlns="http://www.w3.org/2000/svg">
+              <rect width="1200" height="750" fill="#F6F1FC"/>
+              <rect x="270" y="250" width="660" height="250" rx="24" fill="#EFE7FA" stroke="#D5C2ED" stroke-width="2" stroke-dasharray="10 8"/>
+              <line x1="0" y1="210" x2="1200" y2="210" stroke="#FFFFFF" stroke-width="58"/>
+              <line x1="0" y1="210" x2="1200" y2="210" stroke="#E0D6EC" stroke-width="48"/>
+              <text x="600" y="218" text-anchor="middle" fill="#5C4B6E" font-size="22" font-weight="900" font-family="Noto Sans TC, sans-serif">文化路一段 / 縣民大道二段</text>
+              <line x1="0" y1="540" x2="1200" y2="540" stroke="#FFFFFF" stroke-width="58"/>
+              <line x1="0" y1="540" x2="1200" y2="540" stroke="#E0D6EC" stroke-width="48"/>
+              <text x="600" y="548" text-anchor="middle" fill="#271538" font-size="24" font-weight="900" font-family="Noto Sans TC, sans-serif">區運路</text>
+              <line x1="250" y1="0" x2="250" y2="750" stroke="#FFFFFF" stroke-width="46"/>
+              <line x1="250" y1="0" x2="250" y2="750" stroke="#E0D6EC" stroke-width="38"/>
+              <text x="250" y="380" text-anchor="middle" fill="#5C4B6E" font-size="21" font-weight="900" transform="rotate(-90 250 380)" font-family="Noto Sans TC, sans-serif">新府路 / 新站路</text>
+              <line x1="950" y1="0" x2="950" y2="750" stroke="#FFFFFF" stroke-width="46"/>
+              <line x1="950" y1="0" x2="950" y2="750" stroke="#E0D6EC" stroke-width="38"/>
+              <text x="950" y="380" text-anchor="middle" fill="#271538" font-size="21" font-weight="900" transform="rotate(-90 950 380)" font-family="Noto Sans TC, sans-serif">漢生東路</text>
+              <line x1="390" y1="516" x2="810" y2="516" stroke="#E11D74" stroke-width="18" stroke-linecap="round"/>
+              <line x1="390" y1="516" x2="810" y2="516" stroke="#FFE600" stroke-width="4" stroke-dasharray="12 10" stroke-linecap="round"/>
+              <rect x="430" y="592" width="340" height="46" rx="23" fill="#E11D74" stroke="#FFFFFF" stroke-width="3"/>
+              <text x="600" y="622" text-anchor="middle" fill="#FFFFFF" font-size="18" font-weight="900" font-family="Noto Sans TC, sans-serif">★ 臨時停靠區（區運路）</text>
+              <rect x="380" y="315" width="440" height="125" rx="22" fill="#8131B0" stroke="#FFE600" stroke-width="5"/>
+              <text x="600" y="368" text-anchor="middle" fill="#FFFFFF" font-size="24" font-weight="900" font-family="Noto Sans TC, sans-serif">板橋體育場</text>
+              <rect x="475" y="386" width="250" height="32" rx="16" fill="#FFE600"/>
+              <text x="600" y="408" text-anchor="middle" fill="#271538" font-size="16" font-weight="900" font-family="Noto Sans TC, sans-serif">★ 競賽主會場</text>
+              
+              <a class="pin-link" href="https://www.google.com/maps/dir/?api=1&destination=%E6%96%B0%E5%8C%97%E5%B8%82%E5%B8%82%E6%B0%91%E5%BB%A3%E5%A0%B4%E5%9C%B0%E4%B8%8B%E5%81%9C%E8%BB%8A%E5%A0%B4" target="_blank" rel="noopener noreferrer">
+                <g class="pin-shape" transform="translate(410, 145)">
+                  <circle r="28" fill="#8131B0" stroke="#FFE600" stroke-width="4.5"/>
+                  <text y="8" text-anchor="middle" fill="#FFFFFF" font-size="22" font-weight="900" font-family="Noto Sans TC, sans-serif">P1</text>
+                </g>
+              </a>
+
+              <a class="pin-link" href="https://www.google.com/maps/dir/?api=1&destination=%E5%8F%AD%E5%8F%AD%E6%88%BF%20%E6%96%B0%E7%89%88%E5%A4%A7%E6%A8%93%E5%A0%B4%20%E6%9D%BF%E6%A9%8B" target="_blank" rel="noopener noreferrer">
+                <g class="pin-shape" transform="translate(790, 145)">
+                  <circle r="28" fill="#8131B0" stroke="#FFE600" stroke-width="4.5"/>
+                  <text y="8" text-anchor="middle" fill="#FFFFFF" font-size="22" font-weight="900" font-family="Noto Sans TC, sans-serif">P2</text>
+                </g>
+              </a>
+
+              <a class="pin-link" href="https://www.google.com/maps/dir/?api=1&destination=%E6%9D%BF%E6%A9%8B%E8%BB%8A%E7%AB%99%E5%81%9C%E8%BB%8A%E5%A0%B4" target="_blank" rel="noopener noreferrer">
+                <g class="pin-shape" transform="translate(165, 380)">
+                  <circle r="28" fill="#8131B0" stroke="#FF9AC3" stroke-width="4.5"/>
+                  <text y="8" text-anchor="middle" fill="#FFFFFF" font-size="22" font-weight="900" font-family="Noto Sans TC, sans-serif">P3</text>
+                </g>
+              </a>
+
+              <a class="pin-link" href="https://www.google.com/maps/dir/?api=1&destination=%E7%89%B9%E5%B0%88%E4%B8%89%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%9D%BF%E6%A9%8B" target="_blank" rel="noopener noreferrer">
+                <g class="pin-shape" transform="translate(1035, 380)">
+                  <circle r="28" fill="#8131B0" stroke="#FF9AC3" stroke-width="4.5"/>
+                  <text y="8" text-anchor="middle" fill="#FFFFFF" font-size="22" font-weight="900" font-family="Noto Sans TC, sans-serif">P4</text>
+                </g>
+              </a>
+
+              <a class="pin-link" href="https://www.google.com/maps/dir/?api=1&destination=%E6%9D%BF%E6%A9%8B%E5%A4%A7%E9%81%A0%E7%99%BE%E5%81%9C%E8%BB%8A%E5%A0%B4" target="_blank" rel="noopener noreferrer">
+                <g class="pin-shape" transform="translate(835, 625)">
+                  <circle r="28" fill="#8131B0" stroke="#FF9AC3" stroke-width="4.5"/>
+                  <text y="8" text-anchor="middle" fill="#FFFFFF" font-size="22" font-weight="900" font-family="Noto Sans TC, sans-serif">P5</text>
+                </g>
+              </a>
+            </svg>
+            <span class="zoom-hint">點擊 P 點導航／點擊地圖放大</span>
+          </div>
+          <div class="photo-caption">
+            <span style="display:inline-flex;align-items:center;gap:14px;flex-wrap:wrap;">
+              <span style="display:inline-flex;align-items:center;gap:6px;"><span style="display:inline-block;width:18px;height:7px;border-radius:4px;background:#E11D74;"></span><strong>主要臨停上下車區</strong></span>
+              <span style="display:inline-flex;align-items:center;gap:6px;"><span style="display:inline-block;width:14px;height:14px;border-radius:50%;background:#8131B0;border:2px solid #FFE600;"></span><strong>鄰近停車場</strong></span>
+            </span>
+            <span class="pill pill-pink">即停即離・請勿久停</span>
+          </div>
+        </div>
+
+        <div class="dropoff-list">
+          <article class="card dropoff-item">
+            <div class="dropoff-header">
+              <span class="pill pill-pink">主要上下車點</span>
+              <span class="pill pill-purple">區運路</span>
+            </div>
+            <h3 class="dropoff-title">區運路（選手、貴賓臨時上下車區）</h3>
+            <p class="dropoff-desc">選手搭乘小客車或大客車可於區運路臨停下車後步行至板橋第一運動場大門進入會場；申請區運路上靠場館旁機車車位賽會期間禁止臨停，與前後紅線開放選手車輛臨時上下車。</p>
+            <div>
+              <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/dir/?api=1&destination=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E6%BC%A2%E7%94%9F%E6%9D%B1%E8%B7%AF278%E8%99%9F%20%E5%8D%80%E9%81%8B%E8%B7%AF" target="_blank" rel="noopener noreferrer">
+                開啟 Google Maps 導航（區運路）→
+              </a>
+            </div>
+          </article>
+
+          <article class="card dropoff-item secondary">
+            <div class="dropoff-header">
+              <span class="pill pill-purple">工作車動線</span>
+              <span class="pill pill-cyan">公務與救護</span>
+            </div>
+            <h3 class="dropoff-title">工作車停等位置</h3>
+            <p class="dropoff-desc">由區運路指定出入口進入板橋體育場指定位置停放工作車輛。</p>
+          </article>
+
+          <div class="notice-box">
+            <strong>交通疏導重點：</strong>管制疏導重點路段為漢生東路、民權路及海山高中周邊路口，設置連桿設施並視情況增減義交人數。
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="parking">
+      <div class="section-head">
+        <div>
+          <span class="section-tag">PARKING &amp; NAVIGATION</span>
+          <h2>停車場資訊與 Google Maps 導航</h2>
+          <p class="section-note">提供鄰近民眾停車場（P1–P5）以及工作車／公務車停放區域。</p>
+        </div>
+      </div>
+
+      <div class="filter-bar" role="tablist" aria-label="篩選停車場類別">
+        <button class="filter-tab active" type="button" data-filter="all">全部 (6)</button>
+        <button class="filter-tab" type="button" data-filter="public">鄰近民眾 P1–P5 (5)</button>
+        <button class="filter-tab" type="button" data-filter="vip">工作車與貴賓 (1)</button>
+      </div>
+
+      <div class="parking-grid" id="parkingGrid">
+        
+        <article class="card park-card" data-category="public">
+          <div class="park-top">
+            <h3 class="park-name">新北市市民廣場地下停車場</h3>
+            <span class="park-code">P1</span>
+          </div>
+          <div class="park-specs">
+            <span class="pill pill-cyan">距離 400公尺</span><span class="pill pill-purple">汽車 841 輛</span><span class="pill pill-purple">機車 1,797 輛</span>
+          </div>
+          <p class="park-addr">鄰近板橋體育場，距離會場約 400公尺。</p>
+          <div class="park-footer">
+            <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/dir/?api=1&destination=%E6%96%B0%E5%8C%97%E5%B8%82%E5%B8%82%E6%B0%91%E5%BB%A3%E5%A0%B4%E5%9C%B0%E4%B8%8B%E5%81%9C%E8%BB%8A%E5%A0%B4" target="_blank" rel="noopener noreferrer">
+              Google Maps 導航 →
+            </a>
+          </div>
+        </article>
+
+        <article class="card park-card" data-category="public">
+          <div class="park-top">
+            <h3 class="park-name">叭叭房（新版大樓場）</h3>
+            <span class="park-code">P2</span>
+          </div>
+          <div class="park-specs">
+            <span class="pill pill-cyan">距離 500公尺</span><span class="pill pill-purple">汽車 89 輛</span>
+          </div>
+          <p class="park-addr">鄰近板橋體育場，距離會場約 500公尺。</p>
+          <div class="park-footer">
+            <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/dir/?api=1&destination=%E5%8F%AD%E5%8F%AD%E6%88%BF%20%E6%96%B0%E7%89%88%E5%A4%A7%E6%A8%93%E5%A0%B4%20%E6%9D%BF%E6%A9%8B" target="_blank" rel="noopener noreferrer">
+              Google Maps 導航 →
+            </a>
+          </div>
+        </article>
+
+        <article class="card park-card" data-category="public">
+          <div class="park-top">
+            <h3 class="park-name">板橋車站停車場</h3>
+            <span class="park-code">P3</span>
+          </div>
+          <div class="park-specs">
+            <span class="pill pill-cyan">距離 750公尺</span><span class="pill pill-purple">汽車 883 輛</span><span class="pill pill-purple">機車 256 輛</span>
+          </div>
+          <p class="park-addr">鄰近板橋體育場，距離會場約 750公尺。</p>
+          <div class="park-footer">
+            <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/dir/?api=1&destination=%E6%9D%BF%E6%A9%8B%E8%BB%8A%E7%AB%99%E5%81%9C%E8%BB%8A%E5%A0%B4" target="_blank" rel="noopener noreferrer">
+              Google Maps 導航 →
+            </a>
+          </div>
+        </article>
+
+        <article class="card park-card" data-category="public">
+          <div class="park-top">
+            <h3 class="park-name">特專三停車場</h3>
+            <span class="park-code">P4</span>
+          </div>
+          <div class="park-specs">
+            <span class="pill pill-cyan">距離 700公尺</span><span class="pill pill-yellow">大型車 10 輛</span><span class="pill pill-purple">汽車 271 輛</span><span class="pill pill-purple">機車 2,842 輛</span>
+          </div>
+          <p class="park-addr">鄰近板橋體育場，距離會場約 700公尺。</p>
+          <div class="park-footer">
+            <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/dir/?api=1&destination=%E7%89%B9%E5%B0%88%E4%B8%89%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%9D%BF%E6%A9%8B" target="_blank" rel="noopener noreferrer">
+              Google Maps 導航 →
+            </a>
+          </div>
+        </article>
+
+        <article class="card park-card" data-category="public">
+          <div class="park-top">
+            <h3 class="park-name">板橋大遠百停車場</h3>
+            <span class="park-code">P5</span>
+          </div>
+          <div class="park-specs">
+            <span class="pill pill-cyan">距離 350公尺</span><span class="pill pill-purple">汽車 610 輛</span><span class="pill pill-purple">機車 1,582 輛</span>
+          </div>
+          <p class="park-addr">鄰近板橋體育場，距離會場約 350公尺。</p>
+          <div class="park-footer">
+            <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/dir/?api=1&destination=%E6%9D%BF%E6%A9%8B%E5%A4%A7%E9%81%A0%E7%99%BE%E5%81%9C%E8%BB%8A%E5%A0%B4" target="_blank" rel="noopener noreferrer">
+              Google Maps 導航 →
+            </a>
+          </div>
+        </article>
+        <article class="card park-card" data-category="vip">
+          <div class="park-top">
+            <h3 class="park-name">板橋體育場（工作車／公務車）</h3>
+            <span class="park-code vip">工作車</span>
+          </div>
+          <div class="park-specs">
+            <span class="pill pill-pink">救護車・警車・消防車</span>
+            <span class="pill pill-pink">工作車輛</span>
+          </div>
+          <p class="park-addr">由區運路指定出入口進入板橋體育場指定位置停放工作車輛。</p>
+          <div class="park-footer">
+            <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/dir/?api=1&destination=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E6%BC%A2%E7%94%9F%E6%9D%B1%E8%B7%AF278%E8%99%9F" target="_blank" rel="noopener noreferrer">
+              Google Maps 導航 →
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="transit">
+      <div class="section-head">
+        <div>
+          <span class="section-tag">PUBLIC TRANSIT</span>
+          <h2>大眾運輸與自行開車</h2>
+          <p class="section-note">建議多加利用捷運、公車等大眾運輸工具前往會場。</p>
+        </div>
+      </div>
+
+      <div class="transit-grid">
+        <div class="card">
+          <div class="rail-list">
+            <div class="rail-card cyan">
+              <div class="rail-title">捷運／鐵路</div>
+              <div class="rail-name">大眾運輸轉乘指引</div>
+              <div class="rail-desc">搭乘臺北捷運板南線至新埔站或板橋站，轉乘公車至板橋體育場或步行前往。</div>
+            </div>
+          </div>
+
+          <h3 style="margin:6px 0 6px;font-size:1.02rem;color:var(--ink);">周邊公車站與行經路線</h3>
+          <div style="overflow-x:auto;">
+            <table class="bus-table">
+              <thead>
+                <tr>
+                  <th>站名</th>
+                  <th>距離</th>
+                  <th>行經路線</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                <tr>
+                  <td><strong>第一運動場站</strong></td>
+                  <td style="white-space:nowrap;">100公尺</td>
+                  <td><div class="bus-chips"><span class="bus-chip">847</span><span class="bus-chip">847經貴興路</span></div></td>
+                </tr>
+
+                <tr>
+                  <td><strong>深丘里(板橋放送所)</strong></td>
+                  <td style="white-space:nowrap;">450公尺</td>
+                  <td><div class="bus-chips"><span class="bus-chip">307</span><span class="bus-chip">307經西藏路</span><span class="bus-chip">651</span></div></td>
+                </tr>
+
+                <tr>
+                  <td><strong>海山高中站</strong></td>
+                  <td style="white-space:nowrap;">100公尺</td>
+                  <td><div class="bus-chips"><span class="bus-chip">265區間車</span></div></td>
+                </tr>
+
+                <tr>
+                  <td><strong>板橋車站</strong></td>
+                  <td style="white-space:nowrap;">800公尺</td>
+                  <td><div class="bus-chips"><span class="bus-chip">99</span><span class="bus-chip">234</span><span class="bus-chip">307</span><span class="bus-chip">651</span><span class="bus-chip">667</span><span class="bus-chip">702</span><span class="bus-chip">705</span><span class="bus-chip">786</span><span class="bus-chip">805</span><span class="bus-chip">810</span><span class="bus-chip">824</span><span class="bus-chip">847</span><span class="bus-chip">848</span><span class="bus-chip">857</span><span class="bus-chip">897</span><span class="bus-chip">920</span><span class="bus-chip">932</span><span class="bus-chip">947</span><span class="bus-chip">948</span><span class="bus-chip">952</span><span class="bus-chip">965</span><span class="bus-chip">982</span><span class="bus-chip">藍32</span><span class="bus-chip">藍37</span><span class="bus-chip">藍38</span></div></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card">
+          <span class="section-tag">DRIVING ROUTES</span>
+          <h3 style="margin:2px 0 8px;font-size:1.15rem;color:var(--ink);">自行開車建議路線</h3>
+          <ul class="route-list">
+            <li><strong style="color:var(--purple-deep);display:block;margin-bottom:4px;">國道一號</strong>五股交流道 → 台64線下板橋／漢生東路出口 → 漢生東路</li><li><strong style="color:var(--purple-deep);display:block;margin-bottom:4px;">國道三號</strong>中和交流道 → 台64線 → 民生路或漢生東路</li>
+          </ul>
+          <div style="margin-top:18px;">
+            <a class="btn btn-primary btn-sm" style="width:100%;" href="https://www.google.com/maps/dir/?api=1&destination=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E6%BC%A2%E7%94%9F%E6%9D%B1%E8%B7%AF278%E8%99%9F" target="_blank" rel="noopener noreferrer">
+              開啟 Google Maps 規劃行車路線 →
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="qr">
+      <div class="qr-banner">
+        <div class="qr-info">
+          <span class="section-tag" style="margin:0;">SHARE &amp; SCAN</span>
+          <h2 style="margin:0;">手機掃描開啟本網站</h2>
+          <p class="section-note" style="max-width:490px;margin:0;">
+            右側為 QR Code 示意圖，實際部署上線後可替換為正式網址產生的 QR Code 圖片，方便列印張貼於活動現場或群組分享。
+          </p>
+          <div class="qr-url">https://sport116ntpc.com/banqiao-stadium-traffic/</div>
+        </div>
+
+        <div class="qr-frame" aria-label="QR Code 示意圖">
+          <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" width="172" height="172">
+            <rect width="120" height="120" fill="#FFFFFF"/>
+            <rect x="8" y="8" width="30" height="30" rx="4" fill="none" stroke="#8131B0" stroke-width="6"/>
+            <rect x="17" y="17" width="12" height="12" rx="2" fill="#8131B0"/>
+            <rect x="82" y="8" width="30" height="30" rx="4" fill="none" stroke="#8131B0" stroke-width="6"/>
+            <rect x="91" y="17" width="12" height="12" rx="2" fill="#8131B0"/>
+            <rect x="8" y="82" width="30" height="30" rx="4" fill="none" stroke="#8131B0" stroke-width="6"/>
+            <rect x="17" y="91" width="12" height="12" rx="2" fill="#8131B0"/>
+            <rect x="48" y="8" width="8" height="8" fill="#5B1E82"/>
+            <rect x="64" y="8" width="8" height="8" fill="#8131B0"/>
+            <rect x="56" y="20" width="8" height="8" fill="#8131B0"/>
+            <rect x="48" y="32" width="8" height="8" fill="#5B1E82"/>
+            <rect x="64" y="32" width="8" height="8" fill="#5B1E82"/>
+            <rect x="8" y="48" width="8" height="8" fill="#5B1E82"/>
+            <rect x="24" y="48" width="8" height="8" fill="#8131B0"/>
+            <rect x="40" y="48" width="8" height="8" fill="#8131B0"/>
+            <rect x="56" y="48" width="16" height="16" rx="3" fill="#D4206E"/>
+            <rect x="80" y="48" width="8" height="8" fill="#5B1E82"/>
+            <rect x="96" y="48" width="16" height="8" fill="#8131B0"/>
+            <rect x="16" y="64" width="16" height="8" fill="#8131B0"/>
+            <rect x="48" y="72" width="8" height="8" fill="#5B1E82"/>
+            <rect x="64" y="72" width="8" height="8" fill="#8131B0"/>
+            <rect x="80" y="64" width="8" height="16" fill="#8131B0"/>
+            <rect x="96" y="72" width="8" height="8" fill="#5B1E82"/>
+            <rect x="48" y="88" width="8" height="8" fill="#8131B0"/>
+            <rect x="64" y="88" width="16" height="8" fill="#5B1E82"/>
+            <rect x="88" y="88" width="8" height="8" fill="#8131B0"/>
+            <rect x="104" y="88" width="8" height="16" fill="#5B1E82"/>
+            <rect x="48" y="104" width="16" height="8" fill="#5B1E82"/>
+            <rect x="72" y="104" width="8" height="8" fill="#8131B0"/>
+            <rect x="88" y="104" width="8" height="8" fill="#5B1E82"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;">
+      <div>
+        <span class="footer-brand">116年全中運・新之所向</span>
+      </div>
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <a href="https://sport116ntpc.com/" target="_blank" rel="noopener noreferrer">116年全中運官方網站</a>
+        <span style="opacity:0.6;">｜</span>
+        <a href="https://www.ntpc.gov.tw/" target="_blank" rel="noopener noreferrer">新北市政府官方網站</a>
+        <span style="opacity:0.6;">｜</span>
+        <a href="https://www.facebook.com/myntpc" target="_blank" rel="noopener noreferrer">我的新北市 FB</a>
+        <span style="opacity:0.6;">｜</span>
+        <a href="https://line.me/R/ti/p/@ntpc" target="_blank" rel="noopener noreferrer">新北市政府官方 LINE</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="示意圖放大檢視">
+    <button class="lightbox-close" type="button" id="lightboxClose" aria-label="關閉">×</button>
+    <div class="lightbox-inner">
+      <div class="lb-stage" id="lbStage"></div>
+      <div class="lightbox-cap" id="lightboxCap"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const toastEl = document.getElementById('toast');
+    let toastTimer;
+    function showToast(msg) {
+      toastEl.textContent = msg;
+      toastEl.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2200);
+    }
+    document.querySelectorAll('[data-copy]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const text = btn.getAttribute('data-copy');
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand('copy');
+          showToast('已複製地址：' + text);
+        } catch (err) {
+          showToast('請手動複製地址：' + text);
+        }
+        ta.remove();
+      });
+    });
+    const tabs = document.querySelectorAll('.filter-tab');
+    const cards = document.querySelectorAll('.park-card');
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        tabs.forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+        const filter = tab.getAttribute('data-filter');
+        cards.forEach(card => {
+          const match = filter === 'all' || card.getAttribute('data-category') === filter;
+          card.classList.toggle('hidden', !match);
+        });
+      });
+    });
+    const lb = document.getElementById('lightbox');
+    const lbStage = document.getElementById('lbStage');
+    const lbCap = document.getElementById('lightboxCap');
+    const lbClose = document.getElementById('lightboxClose');
+    function closeLb() { lb.classList.remove('open'); lbStage.innerHTML = ''; }
+    document.querySelectorAll('[data-lightbox-stage]').forEach(stage => {
+      stage.addEventListener('click', e => {
+        if (e.target.closest('a.pin-link')) return;
+        lbStage.innerHTML = '';
+        const svg = stage.querySelector('svg');
+        if (svg) lbStage.appendChild(svg.cloneNode(true));
+        lbCap.textContent = stage.getAttribute('data-caption') || '';
+        lb.classList.add('open');
+      });
+    });
+    lbClose.addEventListener('click', closeLb);
+    lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
+  </script>
+</body>
+</html>

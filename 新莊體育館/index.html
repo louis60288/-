@@ -1,0 +1,1702 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light only" />
+  <title>新莊體育館 場館交通指南｜116年全國中等學校運動會・新之所向</title>
+  <meta name="description" content="116年全國中等學校運動會「新之所向」新莊體育館場館交通資訊：基本競賽日期、臨時上下車點、周邊停車場與 Google Maps 導航、大眾運輸。" />
+  <meta name="theme-color" content="#8131B0" />
+  <style>
+    /* Force bright light palette (white base + 116 Games Track Purple accents) */
+    :root {
+      color-scheme: light only;
+      --purple: #8131B0;         /* 跑道紫 PANTONE 527C */
+      --purple-deep: #5B1E82;
+      --purple-soft: #F3E9FB;
+      --purple-tint: #FAF6FE;
+      --purple-border: #E4D2F2;
+      --pink: #FF9AC3;           /* 節奏粉 PANTONE 211C */
+      --pink-deep: #D4206E;
+      --pink-soft: #FFF0F6;
+      --yellow: #FFE600;         /* 力量黃 PANTONE 109C */
+      --yellow-soft: #FFFBE0;
+      --cyan: #62EBFF;           /* 平衡藍 PANTONE 298C */
+      --cyan-deep: #007A94;
+      --cyan-soft: #E8FBFF;
+      --white: #FFFFFF;
+      --bg: #FFFFFF;
+      --surface: #FFFFFF;
+      --ink: #271538;
+      --muted: #5C4B6E;
+      --subtle: #7A698C;
+      --radius: 20px;
+      --radius-sm: 12px;
+      --shadow-sm: 0 4px 14px rgba(129, 49, 176, 0.08);
+      --shadow-md: 0 12px 30px rgba(129, 49, 176, 0.11);
+      --shadow-lg: 0 20px 44px rgba(129, 49, 176, 0.16);
+      --maxw: 1120px;
+    }
+
+    * { box-sizing: border-box; }
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+      background: #FFFFFF;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Noto Sans TC", "PingFang TC", "Hiragino Sans GB", "Microsoft JhengHei", system-ui, -apple-system, sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 92% 18%, rgba(255, 154, 195, 0.14), transparent 34%),
+        radial-gradient(circle at 6% 45%, rgba(98, 235, 255, 0.14), transparent 30%),
+        linear-gradient(180deg, #FFFFFF 0%, #FAF7FD 48%, #FFFFFF 100%);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    img { max-width: 100%; display: block; }
+    a { color: inherit; }
+
+    .container {
+      width: min(100% - 32px, var(--maxw));
+      margin-inline: auto;
+    }
+
+    /* Sticky Bright White Topbar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 2px solid var(--purple-border);
+      box-shadow: 0 2px 14px rgba(129, 49, 176, 0.06);
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--purple-deep);
+      font-weight: 900;
+      font-size: 0.98rem;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .brand img {
+      height: 28px;
+      width: auto;
+      display: block;
+    }
+
+    .brand-divider {
+      width: 1.5px;
+      height: 18px;
+      background: var(--purple-border);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .nav-links::-webkit-scrollbar { display: none; }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--muted);
+      font-size: 0.86rem;
+      font-weight: 700;
+      padding: 7px 12px;
+      border-radius: 999px;
+      white-space: nowrap;
+      transition: background 0.16s, color 0.16s;
+    }
+    .nav-links a:hover {
+      background: var(--purple-soft);
+      color: var(--purple);
+    }
+
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--purple);
+      color: #FFFFFF;
+      font-weight: 800;
+      font-size: 0.84rem;
+      padding: 8px 16px;
+      border-radius: 999px;
+      text-decoration: none;
+      white-space: nowrap;
+      flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(129, 49, 176, 0.28);
+      transition: transform 0.15s, background 0.15s;
+    }
+    .nav-cta:hover { background: var(--purple-deep); transform: translateY(-1px); }
+
+    /* Official KV Banner */
+    .official-kv {
+      background: linear-gradient(90deg, #7630A6 0%, #8131B0 50%, #7630A6 100%);
+      border-bottom: 4px solid var(--yellow);
+      display: flex;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .official-kv img {
+      width: min(100%, 1440px);
+      height: auto;
+      display: block;
+    }
+
+    /* Bright White + Purple Hero */
+    .hero {
+      padding: 44px 0 48px;
+      background:
+        radial-gradient(circle at 86% 24%, rgba(129, 49, 176, 0.11), transparent 40%),
+        radial-gradient(circle at 12% 80%, rgba(255, 154, 195, 0.18), transparent 36%),
+        #FFFFFF;
+      border-bottom: 1px solid var(--purple-border);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 5px 14px;
+      border-radius: 999px;
+      background: var(--purple-soft);
+      border: 1.5px solid var(--purple-border);
+      color: var(--purple-deep);
+      font-size: 0.82rem;
+      font-weight: 800;
+      margin-bottom: 14px;
+    }
+
+    .eyebrow-badge {
+      background: var(--purple);
+      color: #FFFFFF;
+      font-size: 0.72rem;
+      font-weight: 900;
+      padding: 1px 8px;
+      border-radius: 999px;
+    }
+
+    .hero h1 {
+      margin: 0 0 12px;
+      font-size: clamp(2.2rem, 4.6vw, 3.3rem);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      font-weight: 900;
+      color: var(--ink);
+    }
+    .hero h1 .hl { color: var(--purple); }
+
+    .hero-sub {
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-size: 1.02rem;
+      max-width: 520px;
+    }
+
+    .address-row {
+      display: inline-flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      background: var(--purple-tint);
+      border: 1.5px solid var(--purple-border);
+      border-radius: 14px;
+      padding: 9px 14px;
+      margin-bottom: 22px;
+      font-size: 0.94rem;
+      color: var(--ink);
+    }
+
+    .copy-btn {
+      appearance: none;
+      border: 1.5px solid var(--purple);
+      background: #FFFFFF;
+      color: var(--purple);
+      font: inherit;
+      font-size: 0.76rem;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .copy-btn:hover { background: var(--purple); color: #FFFFFF; }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .hero-art {
+      border-radius: 24px;
+      overflow: hidden;
+      border: 3px solid var(--purple);
+      box-shadow: 0 18px 36px rgba(129, 49, 176, 0.2);
+      aspect-ratio: 16 / 9;
+      background: var(--purple-soft);
+    }
+    .hero-art img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: right center;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      font-weight: 800;
+      font-size: 0.92rem;
+      padding: 11px 20px;
+      border-radius: 12px;
+      text-decoration: none;
+      border: 2px solid transparent;
+      cursor: pointer;
+      transition: transform 0.14s, background 0.14s, box-shadow 0.14s;
+    }
+    .btn:hover { transform: translateY(-1px); }
+
+    .btn-primary {
+      background: var(--purple);
+      color: #FFFFFF;
+      box-shadow: 0 6px 18px rgba(129, 49, 176, 0.28);
+    }
+    .btn-primary:hover { background: var(--purple-deep); }
+
+    .btn-outline {
+      background: #FFFFFF;
+      color: var(--purple);
+      border-color: var(--purple-border);
+    }
+    .btn-outline:hover { background: var(--purple-soft); border-color: var(--purple); }
+
+    .btn-sm {
+      padding: 9px 14px;
+      font-size: 0.85rem;
+      border-radius: 10px;
+    }
+
+    /* Quick Jump Strip */
+    .quick-strip {
+      padding: 24px 0 0;
+    }
+
+    .quick-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+    }
+
+    .quick-tile {
+      background: #FFFFFF;
+      border: 1.5px solid var(--purple-border);
+      border-radius: 16px;
+      padding: 14px 16px;
+      text-decoration: none;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      transition: transform 0.15s, border-color 0.15s, box-shadow 0.15s;
+    }
+    .quick-tile:hover {
+      transform: translateY(-2px);
+      border-color: var(--purple);
+      box-shadow: var(--shadow-md);
+    }
+
+    .tile-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .tile-title { font-weight: 900; font-size: 0.94rem; color: var(--ink); }
+    .tile-desc { font-size: 0.77rem; color: var(--subtle); }
+
+    /* Sections */
+    section { padding: 52px 0 4px; }
+
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 22px;
+    }
+
+    .section-tag {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 900;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--purple);
+      background: var(--purple-soft);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: clamp(1.5rem, 2.8vw, 2rem);
+      color: var(--ink);
+      line-height: 1.25;
+      font-weight: 900;
+    }
+
+    .section-note {
+      margin: 5px 0 0;
+      color: var(--muted);
+      font-size: 0.93rem;
+    }
+
+    .card {
+      background: #FFFFFF;
+      border: 1.5px solid var(--purple-border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-sm);
+      padding: 22px;
+    }
+
+    /* Events Grid */
+    .events-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .event-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      padding: 24px 22px;
+      border-top: 5px solid var(--purple);
+      transition: transform 0.16s, box-shadow 0.16s;
+    }
+    .event-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+    .event-card.cyan { border-top-color: #20BFE0; }
+    .event-card.yellow { border-top-color: #F5C400; }
+    .event-card.pink { border-top-color: #F0629D; }
+
+    .event-badge {
+      display: inline-flex;
+      width: fit-content;
+      font-size: 0.75rem;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--purple-soft);
+      color: var(--purple);
+    }
+    .event-card.cyan .event-badge { background: var(--cyan-soft); color: var(--cyan-deep); }
+    .event-card.yellow .event-badge { background: var(--yellow-soft); color: #7C5B00; }
+    .event-card.pink .event-badge { background: var(--pink-soft); color: var(--pink-deep); }
+
+    .event-title { font-size: 1.28rem; font-weight: 900; color: var(--ink); margin: 0; }
+    .event-date { font-size: 1.02rem; font-weight: 800; color: var(--purple); font-variant-numeric: tabular-nums; }
+    .event-meta { font-size: 0.87rem; color: var(--muted); }
+
+    /* Annotated Map Frame */
+    .diagram-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: var(--purple-tint);
+      overflow: hidden;
+      cursor: zoom-in;
+    }
+
+    .diagram-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .diagram-overlay {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+    }
+
+    .diagram-overlay a.pin-link { pointer-events: auto; cursor: pointer; }
+    .diagram-overlay a.pin-link:hover .pin-circle { filter: brightness(1.08); }
+
+    .zoom-hint {
+      position: absolute;
+      right: 12px;
+      bottom: 12px;
+      background: rgba(129, 49, 176, 0.9);
+      color: #FFFFFF;
+      font-size: 0.74rem;
+      font-weight: 800;
+      padding: 5px 11px;
+      border-radius: 999px;
+      pointer-events: none;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.14);
+    }
+
+    .photo-caption {
+      padding: 13px 18px;
+      font-size: 0.86rem;
+      color: var(--muted);
+      border-top: 1px solid var(--purple-border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      background: #FFFFFF;
+    }
+
+    /* Drop-off layout */
+    .dropoff-layout {
+      display: grid;
+      grid-template-columns: 1.18fr 0.82fr;
+      gap: 18px;
+      align-items: stretch;
+    }
+
+    .dropoff-map-card {
+      padding: 0;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      border: 2px solid var(--purple-border);
+      box-shadow: var(--shadow-md);
+    }
+    .dropoff-map-card .diagram-stage { flex: 1; }
+
+    .dropoff-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .dropoff-item {
+      border-left: 5px solid #E11D74;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding: 18px 20px;
+    }
+    .dropoff-item.secondary { border-left-color: var(--purple); }
+
+    .dropoff-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      font-size: 0.74rem;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .pill-pink { background: var(--pink-soft); color: var(--pink-deep); }
+    .pill-purple { background: var(--purple-soft); color: var(--purple); }
+    .pill-yellow { background: var(--yellow-soft); color: #7C5B00; }
+    .pill-cyan { background: var(--cyan-soft); color: var(--cyan-deep); }
+
+    .dropoff-title { margin: 0; font-size: 1.06rem; font-weight: 900; color: var(--ink); }
+    .dropoff-desc { margin: 0; font-size: 0.88rem; color: var(--muted); }
+
+    .notice-box {
+      background: var(--purple-tint);
+      border: 1.5px solid var(--purple-border);
+      color: var(--purple-deep);
+      border-radius: 14px;
+      padding: 13px 16px;
+      font-size: 0.86rem;
+      margin-top: auto;
+    }
+
+    /* Filter tabs */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+
+    .filter-tab {
+      appearance: none;
+      border: 1.5px solid var(--purple-border);
+      background: #FFFFFF;
+      color: var(--muted);
+      font: inherit;
+      font-size: 0.87rem;
+      font-weight: 800;
+      padding: 8px 16px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .filter-tab:hover { border-color: var(--purple); color: var(--purple); background: var(--purple-tint); }
+    .filter-tab.active {
+      background: var(--purple);
+      color: #FFFFFF;
+      border-color: var(--purple);
+      box-shadow: 0 4px 12px rgba(129, 49, 176, 0.25);
+    }
+
+    .parking-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 15px;
+    }
+
+    .park-card {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding: 19px;
+      transition: transform 0.15s, border-color 0.15s, box-shadow 0.15s;
+    }
+    .park-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--purple);
+      box-shadow: var(--shadow-md);
+    }
+    .park-card.hidden { display: none; }
+
+    .park-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .park-code {
+      display: inline-grid;
+      place-items: center;
+      min-width: 42px;
+      height: 36px;
+      padding: 0 9px;
+      border-radius: 10px;
+      background: var(--purple);
+      color: #FFFFFF;
+      font-weight: 900;
+      font-size: 0.88rem;
+      flex-shrink: 0;
+    }
+    .park-code.bus { background: var(--cyan-deep); }
+    .park-code.vip { background: var(--pink-deep); }
+    .park-code.sng { background: var(--purple-deep); }
+
+    .park-name { margin: 0; font-size: 1.02rem; font-weight: 900; color: var(--ink); line-height: 1.3; }
+    .park-specs { display: flex; flex-wrap: wrap; gap: 6px; font-variant-numeric: tabular-nums; }
+    .park-addr { font-size: 0.85rem; color: var(--muted); margin: 0; }
+    .park-route {
+      font-size: 0.79rem;
+      color: var(--subtle);
+      background: var(--purple-tint);
+      border: 1px dashed var(--purple-border);
+      border-radius: 9px;
+      padding: 8px 10px;
+      margin: 0;
+    }
+    .park-footer { margin-top: auto; padding-top: 4px; }
+    .park-footer .btn { width: 100%; }
+
+    /* Maps Grid */
+    .maps-grid {
+      margin-top: 18px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .map-card {
+      padding: 0;
+      overflow: hidden;
+      border: 1.5px solid var(--purple-border);
+      box-shadow: var(--shadow-md);
+    }
+
+    /* Transit */
+    .transit-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 18px;
+      align-items: start;
+    }
+
+    .mrt-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      background: linear-gradient(135deg, var(--purple-soft), #F9ECFF);
+      border: 1.5px solid var(--purple-border);
+      border-left: 5px solid var(--purple);
+      border-radius: 14px;
+      padding: 15px 18px;
+      margin-bottom: 16px;
+    }
+
+    .bus-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+      margin-top: 8px;
+    }
+    .bus-table th, .bus-table td {
+      text-align: left;
+      padding: 11px 9px;
+      border-bottom: 1px solid var(--purple-border);
+      vertical-align: top;
+    }
+    .bus-table th {
+      font-size: 0.78rem;
+      color: var(--purple-deep);
+      font-weight: 800;
+      background: var(--purple-tint);
+    }
+    .bus-chips { display: flex; flex-wrap: wrap; gap: 5px; }
+    .bus-chip {
+      display: inline-block;
+      background: var(--purple-soft);
+      color: var(--purple-deep);
+      font-weight: 800;
+      font-size: 0.78rem;
+      padding: 2px 9px;
+      border-radius: 6px;
+    }
+
+    .route-list {
+      margin: 8px 0 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    /* QR Share Banner Card */
+    .qr-banner {
+      background:
+        radial-gradient(circle at 88% 22%, rgba(255, 154, 195, 0.25), transparent 42%),
+        radial-gradient(circle at 12% 82%, rgba(98, 235, 255, 0.22), transparent 40%),
+        linear-gradient(135deg, var(--purple-tint) 0%, #FFFFFF 55%, var(--purple-soft) 100%);
+      border: 2px solid var(--purple);
+      border-radius: 24px;
+      box-shadow: var(--shadow-lg);
+      padding: 34px 36px;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 28px;
+      align-items: center;
+    }
+
+    .qr-info {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      align-items: flex-start;
+    }
+
+    .qr-info img.qr-logo {
+      height: 36px;
+      width: auto;
+      display: block;
+    }
+
+    .qr-url {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.84rem;
+      background: #FFFFFF;
+      border: 1.5px solid var(--purple-border);
+      padding: 7px 14px;
+      border-radius: 10px;
+      word-break: break-all;
+      color: var(--purple);
+      font-weight: 700;
+    }
+
+    .qr-frame {
+      background: #FFFFFF;
+      padding: 14px;
+      border-radius: 18px;
+      border: 2.5px solid var(--purple);
+      box-shadow: 0 12px 26px rgba(129, 49, 176, 0.16);
+      width: 210px;
+      height: 210px;
+      display: grid;
+      place-items: center;
+    }
+    .qr-frame img { width: 100%; height: 100%; image-rendering: pixelated; }
+
+    /* Bright Purple Footer */
+    footer {
+      margin-top: 56px;
+      background: linear-gradient(135deg, #6E259B 0%, var(--purple) 60%, #983FD0 100%);
+      color: rgba(255, 255, 255, 0.92);
+      padding: 28px 0 34px;
+      font-size: 0.84rem;
+      border-top: 5px solid var(--yellow);
+    }
+
+    .footer-logo {
+      background: #FFFFFF;
+      padding: 6px 12px;
+      border-radius: 10px;
+      display: inline-block;
+    }
+    .footer-logo img { height: 26px; width: auto; display: block; }
+    footer a { color: var(--yellow); text-decoration: none; font-weight: 700; }
+    footer a:hover { text-decoration: underline; }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(91, 30, 130, 0.88);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      backdrop-filter: blur(8px);
+    }
+    .lightbox.open { display: flex; }
+    .lightbox-inner {
+      max-width: min(1040px, 100%);
+      max-height: 92vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+    .lightbox-inner .lb-stage {
+      position: relative;
+      width: min(980px, 92vw);
+      aspect-ratio: 16 / 9;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 3px solid #FFFFFF;
+      background: #FFFFFF;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.3);
+    }
+    .lightbox-inner img { width: 100%; height: 100%; object-fit: cover; }
+    .lightbox-inner svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+    }
+    .lightbox-cap { color: #FFFFFF; font-size: 0.92rem; text-align: center; font-weight: 700; }
+    .lightbox-close {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 2px solid #FFFFFF;
+      background: var(--purple);
+      color: #FFFFFF;
+      font-size: 1.4rem;
+      cursor: pointer;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 22px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--purple);
+      color: #FFFFFF;
+      padding: 10px 20px;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      font-weight: 800;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.2s;
+      z-index: 90;
+      box-shadow: 0 8px 24px rgba(129, 49, 176, 0.32);
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    /* Responsive */
+    @media (max-width: 960px) {
+      .hero-grid,
+      .dropoff-layout,
+      .transit-grid,
+      .maps-grid {
+        grid-template-columns: 1fr;
+      }
+      .parking-grid,
+      .events-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .quick-grid { grid-template-columns: repeat(2, 1fr); }
+      .qr-banner { grid-template-columns: 1fr; text-align: center; justify-items: center; padding: 28px 22px; }
+      .qr-info { align-items: center; }
+    }
+
+    @media (max-width: 620px) {
+      .container { width: min(100% - 24px, var(--maxw)); }
+      .nav-links, .brand-divider { display: none; }
+      .brand img { height: 22px; }
+      .hero { padding: 30px 0 34px; }
+      .parking-grid,
+      .events-grid,
+      .quick-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero-actions .btn { flex: 1 1 100%; }
+      section { padding: 40px 0 4px; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Sticky Bright White Topbar -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top">
+        <img src="assets/logo_116.png" alt="116年全中運 NEW 新" />
+        <span class="brand-divider"></span>
+        <span>新莊體育館</span>
+      </a>
+      <nav class="nav-links" aria-label="快速導覽">
+        <a href="#info">競賽資訊</a>
+        <a href="#dropoff">臨時上下車點</a>
+        <a href="#parking">停車場導航</a>
+        <a href="#transit">大眾運輸</a>
+        <a href="#qr">QR Code</a>
+      </nav>
+      <a class="nav-cta" href="https://www.google.com/maps/dir/?api=1&destination=%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E8%8E%8A%E5%8D%80%E4%B8%AD%E8%8F%AF%E8%B7%AF%E4%B8%80%E6%AE%B575%E8%99%9F" target="_blank" rel="noopener noreferrer">
+        導航至場館 →
+      </a>
+    </div>
+  </header>
+
+  <!-- Official 116 KV Main Visual Banner -->
+  <div class="official-kv" aria-label="116年全國中等學校運動會 新之所向 主視覺橫幅">
+    <img src="assets/kv_banner_116.jpg" alt="116年全國中等學校運動會 新之所向 4.17-4.22 官方主視覺" />
+  </div>
+
+  <!-- Bright White Hero Section -->
+  <section id="top" class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">
+          <span class="eyebrow-badge">116</span>
+          全國中等學校運動會｜新之所向
+        </div>
+        <h1>新莊體育館<br /><span class="hl">場館交通指南</span></h1>
+        <p class="hero-sub">
+          提供開幕典禮、市民之夜與羽球（資格賽）競賽時間、臨時上下車點位置、周邊停車場與大眾運輸資訊，點選按鈕即可直接開啟 Google Maps 導航。
+        </p>
+        <div class="address-row">
+          <span>📍 <strong>新北市新莊區中華路一段 75 號</strong></span>
+          <button class="copy-btn" type="button" data-copy="新北市新莊區中華路一段75號">複製地址</button>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://www.google.com/maps/dir/?api=1&destination=%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E8%8E%8A%E5%8D%80%E4%B8%AD%E8%8F%AF%E8%B7%AF%E4%B8%80%E6%AE%B575%E8%99%9F" target="_blank" rel="noopener noreferrer">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+            Google Maps 導航到場館
+          </a>
+          <a class="btn btn-outline" href="#dropoff">臨時上下車點</a>
+          <a class="btn btn-outline" href="#parking">周邊停車場</a>
+        </div>
+      </div>
+
+      <div class="hero-art">
+        <img src="assets/hero_banner.jpg" alt="新莊體育館與116年全中運羽球運動視覺插圖" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Jump Tiles -->
+  <div class="container quick-strip">
+    <div class="quick-grid">
+      <a class="quick-tile" href="#info">
+        <span class="tile-icon" style="background: var(--purple-soft); color: var(--purple);">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        </span>
+        <div>
+          <div class="tile-title">競賽與活動時間</div>
+          <div class="tile-desc">羽球資格賽・開幕・市民之夜</div>
+        </div>
+      </a>
+      <a class="quick-tile" href="#dropoff">
+        <span class="tile-icon" style="background: var(--pink-soft); color: var(--pink-deep);">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </span>
+        <div>
+          <div class="tile-title">臨時上下車點</div>
+          <div class="tile-desc">地圖標注位置＋一鍵導航</div>
+        </div>
+      </a>
+      <a class="quick-tile" href="#parking">
+        <span class="tile-icon" style="background: var(--yellow-soft); color: #7C5B00;">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 17V7h4a3 3 0 0 1 0 6H9"/></svg>
+        </span>
+        <div>
+          <div class="tile-title">停車場導航</div>
+          <div class="tile-desc">民眾 P1–P5・遊覽車・貴賓</div>
+        </div>
+      </a>
+      <a class="quick-tile" href="#transit">
+        <span class="tile-icon" style="background: var(--cyan-soft); color: var(--cyan-deep);">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="4" y="3" width="16" height="14" rx="2"/><path d="M4 11h16"/><path d="M8 21l2-4"/><path d="M16 21l-2-4"/></svg>
+        </span>
+        <div>
+          <div class="tile-title">捷運與公車</div>
+          <div class="tile-desc">新莊站步行可達・多線公車</div>
+        </div>
+      </a>
+    </div>
+  </div>
+
+  <main class="container">
+    <!-- Section 1: Event & Competition Info -->
+    <section id="info">
+      <div class="section-head">
+        <div>
+          <span class="section-tag">EVENT OVERVIEW</span>
+          <h2>競賽與活動基本資訊</h2>
+          <p class="section-note">活動名稱：116 年全國中等學校運動會 — 開幕前導活動、開幕、羽球（資格賽）｜大會日期：116 年 4 月 17 日（六）～ 4 月 22 日（四）</p>
+        </div>
+      </div>
+
+      <div class="events-grid">
+        <article class="card event-card cyan">
+          <span class="event-badge">賽前資格賽</span>
+          <h3 class="event-title">羽球（資格賽）</h3>
+          <div class="event-date">116 年 3 月 6 日（六）～ 3 月 13 日（六）</div>
+          <div class="event-meta">共計 8 日｜比賽場地：新莊體育館（中華路一段 75 號）</div>
+        </article>
+
+        <article class="card event-card yellow">
+          <span class="event-badge">開幕重點活動</span>
+          <h3 class="event-title">開幕典禮</h3>
+          <div class="event-date">116 年 4 月 17 日（六）</div>
+          <div class="event-meta">共計 1 日｜會場：新莊體育館</div>
+        </article>
+
+        <article class="card event-card pink">
+          <span class="event-badge">開幕前導・系列活動</span>
+          <h3 class="event-title">市民之夜</h3>
+          <div class="event-date">116 年 4 月 18 日（日）</div>
+          <div class="event-meta">共計 1 日｜請多加利用大眾運輸前往會場</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 2: Drop-off Points -->
+    <section id="dropoff">
+      <div class="section-head">
+        <div>
+          <span class="section-tag">DROP-OFF ZONES</span>
+          <h2>臨時上下車點與導航</h2>
+          <p class="section-note">地圖標示中華路一段（體育館側）主要臨停區與和興街輔助臨停路段，點擊標籤或右側按鈕即可開啟導航。</p>
+        </div>
+      </div>
+
+      <div class="dropoff-layout">
+        <div class="card dropoff-map-card">
+          <div class="diagram-stage" data-lightbox-stage="dropoff-map" data-caption="新莊體育館 臨時上下車點地圖（中華路一段主要臨停帶、和興街輔助臨停路段）">
+            <img src="assets/parking_map_p1_p5.jpg" alt="新莊體育館周邊道路地圖，標注中華路一段主要臨時上下車點以及和興街輔助臨停路段" />
+            <svg class="diagram-overlay" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+              <!-- Highlighted Drop-off Zone Bands -->
+              <!-- PRIMARY: 中華路一段 (體育館側) -->
+              <line x1="1220" y1="455" x2="1190" y2="680" stroke="#FFFFFF" stroke-width="34" stroke-linecap="round" opacity="0.92"/>
+              <line x1="1220" y1="455" x2="1190" y2="680" stroke="#E11D74" stroke-width="22" stroke-linecap="round"/>
+              <line x1="1220" y1="455" x2="1190" y2="680" stroke="#FFE600" stroke-width="5" stroke-dasharray="14 12" stroke-linecap="round"/>
+
+              <!-- SECONDARY: 和興街 (西側) -->
+              <line x1="340" y1="360" x2="412" y2="590" stroke="#FFFFFF" stroke-width="26" stroke-linecap="round" opacity="0.9"/>
+              <line x1="340" y1="360" x2="412" y2="590" stroke="#8131B0" stroke-width="15" stroke-linecap="round" stroke-dasharray="22 10"/>
+
+              <!-- Road Names -->
+              <rect x="650" y="96" width="220" height="40" rx="20" fill="rgba(255,255,255,0.94)" stroke="#8131B0" stroke-width="2.5"/>
+              <text x="760" y="124" fill="#271538" font-size="23" font-weight="900" text-anchor="middle" font-family="Noto Sans TC, PingFang TC, sans-serif">復興路一段</text>
+
+              <text x="780" y="832" fill="#271538" font-size="26" font-weight="900" text-anchor="middle" transform="rotate(-6.5 780 832)" font-family="Noto Sans TC, PingFang TC, sans-serif" stroke="#fff" stroke-width="6" paint-order="stroke">公園路</text>
+
+              <text x="1292" y="340" fill="#271538" font-size="24" font-weight="900" text-anchor="middle" transform="rotate(-82 1292 340)" font-family="Noto Sans TC, PingFang TC, sans-serif" stroke="#fff" stroke-width="6" paint-order="stroke">中華路一段</text>
+
+              <text x="296" y="455" fill="#271538" font-size="23" font-weight="900" text-anchor="middle" transform="rotate(72 296 455)" font-family="Noto Sans TC, PingFang TC, sans-serif" stroke="#fff" stroke-width="6" paint-order="stroke">和興街</text>
+
+              <text x="135" y="610" fill="#5C4B6E" font-size="22" font-weight="800" text-anchor="middle" transform="rotate(72 135 610)" font-family="Noto Sans TC, PingFang TC, sans-serif" stroke="#fff" stroke-width="5" paint-order="stroke">新泰路</text>
+
+              <!-- Landmarks -->
+              <rect x="498" y="346" width="168" height="36" rx="18" fill="rgba(255,255,255,0.92)"/>
+              <text x="582" y="372" fill="#5B1E82" font-size="20" font-weight="800" text-anchor="middle" font-family="Noto Sans TC, PingFang TC, sans-serif">新莊棒球場</text>
+
+              <rect x="955" y="302" width="168" height="36" rx="18" fill="rgba(255,255,255,0.92)"/>
+              <text x="1039" y="328" fill="#5B1E82" font-size="20" font-weight="800" text-anchor="middle" font-family="Noto Sans TC, PingFang TC, sans-serif">新莊田徑場</text>
+
+              <rect x="935" y="566" width="194" height="46" rx="23" fill="#8131B0" stroke="#FFE600" stroke-width="3.5"/>
+              <text x="1032" y="597" fill="#FFFFFF" font-size="24" font-weight="900" text-anchor="middle" font-family="Noto Sans TC, PingFang TC, sans-serif">新莊體育館</text>
+
+              <!-- Walking connector from main drop-off to arena -->
+              <line x1="1182" y1="588" x2="1136" y2="588" stroke="#E11D74" stroke-width="5" stroke-dasharray="8 6"/>
+
+              <!-- Clickable Pin 1: PRIMARY 中華路一段 -->
+              <a class="pin-link" href="https://www.google.com/maps/dir/?api=1&destination=%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E8%8E%8A%E5%8D%80%E4%B8%AD%E8%8F%AF%E8%B7%AF%E4%B8%80%E6%AE%B5118%E8%99%9F" target="_blank" rel="noopener noreferrer">
+                <g class="pin-circle">
+                  <rect x="1248" y="528" width="298" height="94" rx="16" fill="#E11D74" stroke="#FFFFFF" stroke-width="4"/>
+                  <text x="1397" y="567" fill="#FFE600" font-size="22" font-weight="900" text-anchor="middle" font-family="Noto Sans TC, PingFang TC, sans-serif">★ 主要上下車點</text>
+                  <text x="1397" y="601" fill="#FFFFFF" font-size="22" font-weight="900" text-anchor="middle" font-family="Noto Sans TC, PingFang TC, sans-serif">中華路一段（體育館側）</text>
+                  <line x1="1248" y1="575" x2="1210" y2="575" stroke="#E11D74" stroke-width="5"/>
+                  <circle cx="1205" cy="575" r="14" fill="#FFE600" stroke="#E11D74" stroke-width="5"/>
+                </g>
+              </a>
+
+              <!-- Clickable Pin 2: 和興街 -->
+              <a class="pin-link" href="https://www.google.com/maps/dir/?api=1&destination=%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E8%8E%8A%E5%8D%80%E5%92%8C%E8%88%88%E8%A1%97" target="_blank" rel="noopener noreferrer">
+                <g class="pin-circle">
+                  <rect x="52" y="476" width="268" height="68" rx="14" fill="#8131B0" stroke="#FFFFFF" stroke-width="3.5"/>
+                  <text x="186" y="505" fill="#62EBFF" font-size="18" font-weight="800" text-anchor="middle" font-family="Noto Sans TC, PingFang TC, sans-serif">輔助臨停・觀眾／遊覽車</text>
+                  <text x="186" y="532" fill="#FFFFFF" font-size="21" font-weight="900" text-anchor="middle" font-family="Noto Sans TC, PingFang TC, sans-serif">和興街上下車路段</text>
+                  <line x1="320" y1="510" x2="375" y2="495" stroke="#8131B0" stroke-width="4.5"/>
+                  <circle cx="378" cy="494" r="11" fill="#62EBFF" stroke="#8131B0" stroke-width="4"/>
+                </g>
+              </a>
+            </svg>
+            <span class="zoom-hint">點擊標籤導航／放大</span>
+          </div>
+          <div class="photo-caption">
+            <span style="display:inline-flex;align-items:center;gap:14px;flex-wrap:wrap;">
+              <span style="display:inline-flex;align-items:center;gap:6px;"><span style="display:inline-block;width:18px;height:7px;border-radius:4px;background:#E11D74;"></span><strong>主要上下車點</strong></span>
+              <span style="display:inline-flex;align-items:center;gap:6px;"><span style="display:inline-block;width:18px;height:7px;border-radius:4px;background:#8131B0;"></span><strong>輔助臨停路段</strong></span>
+            </span>
+            <span class="pill pill-pink">即停即離・請勿久停</span>
+          </div>
+        </div>
+
+        <div class="dropoff-list">
+          <article class="card dropoff-item">
+            <div class="dropoff-header">
+              <span class="pill pill-pink">主要上下車點</span>
+              <span class="pill pill-purple">大客車・小客車</span>
+            </div>
+            <h3 class="dropoff-title">中華路一段 臨時上下車處（體育館側）</h3>
+            <p class="dropoff-desc">
+              位於<strong>復興路一段與公園路之間</strong>，體育館側紅框劃設區域（對面地標近新北市新莊區中華路一段 118 號／大和素食自助餐）。選手下車後可直接步行進入會場。
+            </p>
+            <div>
+              <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/dir/?api=1&destination=%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E8%8E%8A%E5%8D%80%E4%B8%AD%E8%8F%AF%E8%B7%AF%E4%B8%80%E6%AE%B5118%E8%99%9F" target="_blank" rel="noopener noreferrer">
+                開啟 Google Maps 導航（中華路一段）→
+              </a>
+            </div>
+          </article>
+
+          <article class="card dropoff-item secondary">
+            <div class="dropoff-header">
+              <span class="pill pill-purple">觀眾／遊覽車接駁臨停</span>
+              <span class="pill pill-cyan">體育園區西側</span>
+            </div>
+            <h3 class="dropoff-title">和興街（新莊體育園區西側）</h3>
+            <p class="dropoff-desc">
+              提供學生觀眾與表演人員大型遊覽車輔助上下車之臨停路段，人員上下車完畢後請儘速駛離前往指定停車場。
+            </p>
+            <div>
+              <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/dir/?api=1&destination=%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E8%8E%8A%E5%8D%80%E5%92%8C%E8%88%88%E8%A1%97" target="_blank" rel="noopener noreferrer">
+                開啟 Google Maps 導航（和興街）→
+              </a>
+            </div>
+          </article>
+
+          <div class="notice-box">
+            <strong>小提醒：</strong>本活動<strong>無規劃大會接駁專車</strong>，均由參與人士及學校自行前往；大型遊覽車載運人員上下車後請儘速駛離，並保持司機與帶隊人員通話暢通。
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Parking Lots -->
+    <section id="parking">
+      <div class="section-head">
+        <div>
+          <span class="section-tag">PARKING &amp; NAVIGATION</span>
+          <h2>停車場資訊與 Google Maps 導航</h2>
+          <p class="section-note">涵蓋會場鄰近小客車停車場（P1–P5）以及貴賓、代表隊遊覽車、表演人員／觀眾大客車與 SNG 車輛停放區。</p>
+        </div>
+      </div>
+
+      <div class="filter-bar" role="tablist" aria-label="篩選停車場類別">
+        <button class="filter-tab active" type="button" data-filter="all">全部停車場 (10)</button>
+        <button class="filter-tab" type="button" data-filter="public">鄰近民眾 P1–P5 (5)</button>
+        <button class="filter-tab" type="button" data-filter="bus">遊覽車／代表隊 (2)</button>
+        <button class="filter-tab" type="button" data-filter="vip">貴賓・媒體 SNG (3)</button>
+      </div>
+
+      <div class="parking-grid" id="parkingGrid">
+        <!-- P1 -->
+        <article class="card park-card" data-category="public">
+          <div class="park-top">
+            <h3 class="park-name">新莊體育場區停車場</h3>
+            <span class="park-code">P1</span>
+          </div>
+          <div class="park-specs">
+            <span class="pill pill-cyan">距離約 230 公尺</span>
+            <span class="pill pill-purple">汽車 732 輛</span>
+          </div>
+          <p class="park-addr">位於新莊體育園區內，鄰近新莊體育館南側（公園路／中華路一段口旁）。</p>
+          <div class="park-footer">
+            <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/dir/?api=1&destination=%E6%96%B0%E8%8E%8A%E9%AB%94%E8%82%B2%E5%A0%B4%E5%8D%80%E5%81%9C%E8%BB%8A%E5%A0%B4+%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E8%8E%8A%E5%8D%80" target="_blank" rel="noopener noreferrer">
+              Google Maps 導航 →
+            </a>
+          </div>
+        </article>
+
+        <!-- P2 -->
+        <article class="card park-card" data-category="public">
+          <div class="park-top">
+            <h3 class="park-name">新莊體育館地下停車場</h3>
+            <span class="park-code">P2</span>
+          </div>
+          <div class="park-specs">
+            <span class="pill pill-cyan">距離約 250 公尺</span>
+            <span class="pill pill-purple">汽車 456 輛</span>
+          </div>
+          <p class="park-addr">位於體育館地下層（出入口鄰近中華路一段／公園路）。部分車格另保留予貴賓使用。</p>
+          <div class="park-footer">
+            <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/dir/?api=1&destination=%E6%96%B0%E8%8E%8A%E9%AB%94%E8%82%B2%E9%A4%A8%E5%9C%B0%E4%B8%8B%E5%81%9C%E8%BB%8A%E5%A0%B4+%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E8%8E%8A%E5%8D%80" target="_blank" rel="noopener noreferrer">
+              Google Maps 導航 →
+            </a>
+          </div>
+        </article>
+
+        <!-- P3 -->
+        <article class="card park-card" data-category="public">
+          <div class="park-top">
+            <h3 class="park-name">歐特儀停車場（公園路／D區）</h3>
+            <span class="park-code">P3</span>
+          </div>
+          <div class="park-specs">
+            <span class="pill pill-cyan">距離約 300 公尺</span>
+            <span class="pill pill-purple">汽車 33 輛</span>
+          </div>
+          <p class="park-addr">位於體育園區南側公園路上（地圖標示「歐特儀臨時停車場－復興路D區停車場」）。</p>
+          <div class="park-footer">
+            <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/dir/?api=1&destination=%E6%AD%90%E7%89%B9%E5%84%80%E8%87%A8%E6%99%82%E5%81%9C%E8%BB%8A%E5%A0%B4+%E5%85%AC%E5%9C%92%E8%B7%AF+%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E8%8E%8A%E5%8D%80" target="_blank" rel="noopener noreferrer">
+              Google Maps 導航 →
+            </a>
+          </div>
+        </article>
+
+        <!-- P4 -->
+        <article class="card park-card" data-category="public">
+          <div class="park-top">
+            <h3 class="park-name">歐特儀新莊體育園區 A 區</h3>
+            <span class="park-code">P4</span>
+          </div>
+          <div class="park-specs">
+            <span class="pill pill-cyan">距離約 500 公尺</span>
+            <span class="pill pill-purple">汽車 30 輛</span>
+          </div>
+          <p class="park-addr">位於新莊棒球場北側、復興路一段沿線（底圖標示「復興路A區停車場」）。</p>
+          <div class="park-footer">
+            <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/dir/?api=1&destination=%E6%AD%90%E7%89%B9%E5%84%80%E8%87%A8%E6%99%82%E5%81%9C%E8%BB%8A%E5%A0%B4+%E5%BE%A9%E8%88%88%E8%B7%AF%E4%B8%80%E6%AE%B5+%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E8%8E%8A%E5%8D%80" target="_blank" rel="noopener noreferrer">
+              Google Maps 導航 →
+            </a>
+          </div>
+        </article>
+
+        <!-- P5 -->
+        <article class="card park-card" data-category="public">
+          <div class="park-top">
+            <h3 class="park-name">中港平面停車場</h3>
+            <span class="park-code">P5</span>
+          </div>
+          <div class="park-specs">
+            <span class="pill pill-cyan">距離約 500 公尺</span>
+            <span class="pill pill-purple">汽車 14 輛</span>
+          </div>
+          <p class="park-addr">位於新北市新莊區中港路與中華路二段（復興路一段北側）交叉口附近。</p>
+          <div class="park-footer">
+            <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/dir/?api=1&destination=%E4%B8%AD%E6%B8%AF%E5%B9%B3%E9%9D%A2%E5%81%9C%E8%BB%8A%E5%A0%B4+%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E8%8E%8A%E5%8D%80" target="_blank" rel="noopener noreferrer">
+              Google Maps 導航 →
+            </a>
+          </div>
+        </article>
+
+        <!-- Bus 1 -->
+        <article class="card park-card" data-category="bus">
+          <div class="park-top">
+            <h3 class="park-name">三重光復停車場（各縣市代表隊）</h3>
+            <span class="park-code bus">大客</span>
+          </div>
+          <div class="park-specs">
+            <span class="pill pill-yellow">各縣市代表隊專用</span>
+            <span class="pill pill-cyan">大客車 111 格</span>
+          </div>
+          <p class="park-addr">地址：新北市三重區頂文街與神農街交叉口（文件標註：待確認）。</p>
+          <p class="park-route">導引路線：中華路 → (右轉)公園路 → (右轉)新泰路 → (右轉)中環路 → (右轉)新北大道 → (右轉)光復路 → (左轉)頂文街</p>
+          <div class="park-footer">
+            <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/dir/?api=1&destination=%E4%B8%89%E9%87%8D%E5%85%89%E5%BE%A9%E5%B9%B3%E9%9D%A2%E5%81%9C%E8%BB%8A%E5%A0%B4+%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%89%E9%87%8D%E5%8D%80" target="_blank" rel="noopener noreferrer">
+              Google Maps 導航 →
+            </a>
+          </div>
+        </article>
+
+        <!-- Bus 2 -->
+        <article class="card park-card" data-category="bus">
+          <div class="park-top">
+            <h3 class="park-name">五股全虹停車場（表演人員／觀眾）</h3>
+            <span class="park-code bus">大客</span>
+          </div>
+          <div class="park-specs">
+            <span class="pill pill-yellow">表演人員及觀眾</span>
+            <span class="pill pill-cyan">大客車 200 格</span>
+          </div>
+          <p class="park-addr">地址：新北市五股區成泰路一段 98 巷 28 號之 26（地圖登記名：全弘A區收費停車場）。</p>
+          <p class="park-route">導引路線：和興街 → (左轉)新泰路 → (右轉)中環路 → (直行)新五路 → 中山高 → 新五路二段 → (靠右)成泰路一段 98 巷</p>
+          <div class="park-footer">
+            <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/dir/?api=1&destination=%E6%96%B0%E5%8C%97%E5%B8%82%E4%BA%94%E8%82%A1%E5%8D%80%E6%88%90%E6%B3%B0%E8%B7%AF%E4%B8%80%E6%AE%B598%E5%B7%B728%E4%B9%8B26%E8%99%9F" target="_blank" rel="noopener noreferrer">
+              Google Maps 導航 →
+            </a>
+          </div>
+        </article>
+
+        <!-- VIP 1 -->
+        <article class="card park-card" data-category="vip">
+          <div class="park-top">
+            <h3 class="park-name">體育館地下／國民運動中心地下停車場</h3>
+            <span class="park-code vip">貴賓</span>
+          </div>
+          <div class="park-specs">
+            <span class="pill pill-pink">貴賓人員</span>
+            <span class="pill pill-purple">保留 200 格</span>
+          </div>
+          <p class="park-addr">新莊體育館地下停車場及新莊國民運動中心地下停車場（位於公園路與和興街側）。</p>
+          <div class="park-footer">
+            <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/dir/?api=1&destination=%E6%96%B0%E8%8E%8A%E5%9C%8B%E6%B0%91%E9%81%8B%E5%8B%95%E4%B8%AD%E5%BF%83%E5%9C%B0%E4%B8%8B%E5%81%9C%E8%BB%8A%E5%A0%B4" target="_blank" rel="noopener noreferrer">
+              Google Maps 導航 →
+            </a>
+          </div>
+        </article>
+
+        <!-- VIP 2 -->
+        <article class="card park-card" data-category="vip">
+          <div class="park-top">
+            <h3 class="park-name">新莊國民中學地下停車場</h3>
+            <span class="park-code vip">貴賓</span>
+          </div>
+          <div class="park-specs">
+            <span class="pill pill-pink">貴賓人員備援</span>
+            <span class="pill pill-purple">保留 93 格</span>
+          </div>
+          <p class="park-addr">地址：新北市新莊區景德路 138 號 B1～B2。</p>
+          <div class="park-footer">
+            <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/dir/?api=1&destination=%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E8%8E%8A%E5%8D%80%E6%99%AF%E5%BE%B7%E8%B7%AF138%E8%99%9F" target="_blank" rel="noopener noreferrer">
+              Google Maps 導航 →
+            </a>
+          </div>
+        </article>
+
+        <!-- SNG -->
+        <article class="card park-card" data-category="vip">
+          <div class="park-top">
+            <h3 class="park-name">中華路一段 平面凹槽停車區</h3>
+            <span class="park-code sng">SNG</span>
+          </div>
+          <div class="park-specs">
+            <span class="pill pill-purple">SNG 車及記者車輛</span>
+            <span class="pill pill-cyan">可停 49 格</span>
+          </div>
+          <p class="park-addr">位於中華路一段（新莊體育館周邊）平面凹槽停車區。</p>
+          <div class="park-footer">
+            <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/dir/?api=1&destination=%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E8%8E%8A%E5%8D%80%E4%B8%AD%E8%8F%AF%E8%B7%AF%E4%B8%80%E6%AE%B575%E8%99%9F" target="_blank" rel="noopener noreferrer">
+              Google Maps 導航 →
+            </a>
+          </div>
+        </article>
+      </div>
+
+      <!-- Maps Grid -->
+      <div class="maps-grid">
+        <div class="card map-card">
+          <div class="diagram-stage" data-lightbox-stage="p1p5" data-caption="鄰近停車場 P1–P5 位置示意圖（點擊各 P 點可直接開啟 Google Maps 導航）">
+            <img src="assets/parking_map_p1_p5.jpg" alt="新莊體育館鄰近P1至P5停車場位置示意插圖" />
+            <svg class="diagram-overlay" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+              <rect x="650" y="96" width="220" height="40" rx="20" fill="rgba(255,255,255,0.94)" stroke="#8131B0" stroke-width="2.5"/>
+              <text x="760" y="124" fill="#271538" font-size="24" font-weight="900" text-anchor="middle" font-family="Noto Sans TC, PingFang TC, sans-serif">復興路一段</text>
+
+              <text x="760" y="838" fill="#271538" font-size="28" font-weight="900" text-anchor="middle" transform="rotate(-7 760 838)" font-family="Noto Sans TC, PingFang TC, sans-serif" stroke="#fff" stroke-width="6" paint-order="stroke">公園路</text>
+
+              <text x="1246" y="455" fill="#271538" font-size="26" font-weight="900" text-anchor="middle" transform="rotate(-82 1246 455)" font-family="Noto Sans TC, PingFang TC, sans-serif" stroke="#fff" stroke-width="6" paint-order="stroke">中華路一段</text>
+
+              <text x="366" y="540" fill="#271538" font-size="26" font-weight="900" text-anchor="middle" transform="rotate(72 366 540)" font-family="Noto Sans TC, PingFang TC, sans-serif" stroke="#fff" stroke-width="6" paint-order="stroke">和興街</text>
+
+              <text x="148" y="610" fill="#5C4B6E" font-size="24" font-weight="800" text-anchor="middle" transform="rotate(72 148 610)" font-family="Noto Sans TC, PingFang TC, sans-serif" stroke="#fff" stroke-width="5" paint-order="stroke">新泰路</text>
+
+              <rect x="498" y="346" width="168" height="36" rx="18" fill="rgba(255,255,255,0.92)"/>
+              <text x="582" y="372" fill="#5B1E82" font-size="21" font-weight="800" text-anchor="middle" font-family="Noto Sans TC, PingFang TC, sans-serif">新莊棒球場</text>
+
+              <rect x="955" y="302" width="168" height="36" rx="18" fill="rgba(255,255,255,0.92)"/>
+              <text x="1039" y="328" fill="#5B1E82" font-size="21" font-weight="800" text-anchor="middle" font-family="Noto Sans TC, PingFang TC, sans-serif">新莊田徑場</text>
+
+              <rect x="945" y="575" width="176" height="44" rx="22" fill="#8131B0" stroke="#FFE600" stroke-width="3"/>
+              <text x="1033" y="605" fill="#FFFFFF" font-size="23" font-weight="900" text-anchor="middle" font-family="Noto Sans TC, PingFang TC, sans-serif">新莊體育館</text>
+
+              <a class="pin-link" href="https://www.google.com/maps/dir/?api=1&destination=%E6%96%B0%E8%8E%8A%E9%AB%94%E8%82%B2%E5%A0%B4%E5%8D%80%E5%81%9C%E8%BB%8A%E5%A0%B4+%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E8%8E%8A%E5%8D%80" target="_blank" rel="noopener noreferrer">
+                <g class="pin-circle" transform="translate(1132,718)">
+                  <circle r="30" fill="#8131B0" stroke="#FFE600" stroke-width="5"/>
+                  <text y="9" fill="#FFFFFF" font-size="25" font-weight="900" text-anchor="middle" font-family="Noto Sans TC, sans-serif">P1</text>
+                </g>
+              </a>
+              <a class="pin-link" href="https://www.google.com/maps/dir/?api=1&destination=%E6%96%B0%E8%8E%8A%E9%AB%94%E8%82%B2%E9%A4%A8%E5%9C%B0%E4%B8%8B%E5%81%9C%E8%BB%8A%E5%A0%B4+%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E8%8E%8A%E5%8D%80" target="_blank" rel="noopener noreferrer">
+                <g class="pin-circle" transform="translate(1010,730)">
+                  <circle r="30" fill="#8131B0" stroke="#FFE600" stroke-width="5"/>
+                  <text y="9" fill="#FFFFFF" font-size="25" font-weight="900" text-anchor="middle" font-family="Noto Sans TC, sans-serif">P2</text>
+                </g>
+              </a>
+              <a class="pin-link" href="https://www.google.com/maps/dir/?api=1&destination=%E6%AD%90%E7%89%B9%E5%84%80%E8%87%A8%E6%99%82%E5%81%9C%E8%BB%8A%E5%A0%B4+%E5%85%AC%E5%9C%92%E8%B7%AF+%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E8%8E%8A%E5%8D%80" target="_blank" rel="noopener noreferrer">
+                <g class="pin-circle" transform="translate(808,765)">
+                  <circle r="30" fill="#8131B0" stroke="#FF9AC3" stroke-width="5"/>
+                  <text y="9" fill="#FFFFFF" font-size="25" font-weight="900" text-anchor="middle" font-family="Noto Sans TC, sans-serif">P3</text>
+                </g>
+              </a>
+              <a class="pin-link" href="https://www.google.com/maps/dir/?api=1&destination=%E6%AD%90%E7%89%B9%E5%84%80%E8%87%A8%E6%99%82%E5%81%9C%E8%BB%8A%E5%A0%B4+%E5%BE%A9%E8%88%88%E8%B7%AF%E4%B8%80%E6%AE%B5+%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E8%8E%8A%E5%8D%80" target="_blank" rel="noopener noreferrer">
+                <g class="pin-circle" transform="translate(528,158)">
+                  <circle r="30" fill="#8131B0" stroke="#FF9AC3" stroke-width="5"/>
+                  <text y="9" fill="#FFFFFF" font-size="25" font-weight="900" text-anchor="middle" font-family="Noto Sans TC, sans-serif">P4</text>
+                </g>
+              </a>
+              <a class="pin-link" href="https://www.google.com/maps/dir/?api=1&destination=%E4%B8%AD%E6%B8%AF%E5%B9%B3%E9%9D%A2%E5%81%9C%E8%BB%8A%E5%A0%B4+%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E8%8E%8A%E5%8D%80" target="_blank" rel="noopener noreferrer">
+                <g class="pin-circle" transform="translate(1290,74)">
+                  <circle r="30" fill="#007A94" stroke="#62EBFF" stroke-width="5"/>
+                  <text y="9" fill="#FFFFFF" font-size="25" font-weight="900" text-anchor="middle" font-family="Noto Sans TC, sans-serif">P5</text>
+                </g>
+              </a>
+            </svg>
+            <span class="zoom-hint">點擊 P 點導航／放大</span>
+          </div>
+          <div class="photo-caption">
+            <strong>鄰近停車場 P1–P5 互動示意圖</strong>
+            <span>點擊圓標可直接開啟導航</span>
+          </div>
+        </div>
+
+        <div class="card map-card">
+          <div class="diagram-stage" data-lightbox-stage="overview" data-caption="新莊體育園區全區立體配置與周邊停車場對照圖">
+            <img src="assets/parking_map_overview.jpg" alt="新莊體育園區全區立體配置插圖" />
+            <svg class="diagram-overlay" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <rect x="448" y="266" width="152" height="38" rx="19" fill="rgba(91,30,130,0.92)"/>
+              <text x="524" y="292" fill="#FFE600" font-size="21" font-weight="900" text-anchor="middle" font-family="Noto Sans TC, sans-serif">新莊棒球場</text>
+
+              <rect x="965" y="272" width="152" height="38" rx="19" fill="rgba(91,30,130,0.92)"/>
+              <text x="1041" y="298" fill="#FF9AC3" font-size="21" font-weight="900" text-anchor="middle" font-family="Noto Sans TC, sans-serif">新莊田徑場</text>
+
+              <rect x="1158" y="454" width="174" height="42" rx="21" fill="#8131B0" stroke="#FFE600" stroke-width="3"/>
+              <text x="1245" y="483" fill="#FFFFFF" font-size="23" font-weight="900" text-anchor="middle" font-family="Noto Sans TC, sans-serif">新莊體育館</text>
+
+              <rect x="468" y="556" width="118" height="34" rx="17" fill="rgba(0,122,148,0.92)"/>
+              <text x="527" y="580" fill="#FFFFFF" font-size="19" font-weight="800" text-anchor="middle" font-family="Noto Sans TC, sans-serif">景觀湖</text>
+
+              <rect x="738" y="704" width="166" height="36" rx="18" fill="rgba(91,30,130,0.92)"/>
+              <text x="821" y="729" fill="#62EBFF" font-size="19" font-weight="800" text-anchor="middle" font-family="Noto Sans TC, sans-serif">國民運動中心</text>
+
+              <rect x="1012" y="676" width="116" height="34" rx="17" fill="rgba(0,122,148,0.92)"/>
+              <text x="1070" y="700" fill="#FFFFFF" font-size="19" font-weight="800" text-anchor="middle" font-family="Noto Sans TC, sans-serif">網球場</text>
+
+              <rect x="572" y="106" width="234" height="36" rx="18" fill="#8131B0" stroke="#FFFFFF" stroke-width="2.5"/>
+              <text x="689" y="131" fill="#FFFFFF" font-size="19" font-weight="800" text-anchor="middle" font-family="Noto Sans TC, sans-serif">P 復興路 A / B / C 區</text>
+
+              <rect x="1250" y="648" width="204" height="36" rx="18" fill="#8131B0" stroke="#FFFFFF" stroke-width="2.5"/>
+              <text x="1352" y="673" fill="#FFFFFF" font-size="19" font-weight="800" text-anchor="middle" font-family="Noto Sans TC, sans-serif">P 體育場區停車場</text>
+
+              <rect x="615" y="808" width="200" height="36" rx="18" fill="#8131B0" stroke="#FFFFFF" stroke-width="2.5"/>
+              <text x="715" y="833" fill="#FFFFFF" font-size="19" font-weight="800" text-anchor="middle" font-family="Noto Sans TC, sans-serif">P 公園路 / 機車區</text>
+            </svg>
+            <span class="zoom-hint">點擊放大</span>
+          </div>
+          <div class="photo-caption">
+            <strong>園區周邊停車場全區立體圖</strong>
+            <span>含運動中心、網球場與外圍車區</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Public Transit -->
+    <section id="transit">
+      <div class="section-head">
+        <div>
+          <span class="section-tag">PUBLIC TRANSIT</span>
+          <h2>大眾運輸與自行開車</h2>
+          <p class="section-note">活動期間建議優先搭乘捷運與公車前往，節省尋找車位時間。</p>
+        </div>
+      </div>
+
+      <div class="transit-grid">
+        <div class="card">
+          <div class="mrt-card">
+            <div>
+              <div style="font-size:0.78rem;font-weight:900;color:var(--purple);">臺北捷運・中和新蘆線（橘線）</div>
+              <div style="font-size:1.2rem;font-weight:900;color:var(--ink);">新莊站 下車</div>
+              <div style="font-size:0.86rem;color:var(--muted);">沿中華路一段步行即可到達新莊體育館</div>
+            </div>
+            <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/dir/?api=1&destination=%E6%8D%B7%E9%81%8B%E6%96%B0%E8%8E%8A%E7%AB%99" target="_blank" rel="noopener noreferrer">
+              導航至新莊站 →
+            </a>
+          </div>
+
+          <h3 style="margin:6px 0 4px;font-size:1.02rem;color:var(--ink);">周邊公車站與行經路線</h3>
+          <table class="bus-table">
+            <thead>
+              <tr>
+                <th>站名</th>
+                <th>距離</th>
+                <th>行經路線</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>新莊體育館／<br />中華路一段</strong></td>
+                <td style="white-space:nowrap;">100 公尺</td>
+                <td>
+                  <div class="bus-chips">
+                    <span class="bus-chip">99</span>
+                    <span class="bus-chip">299</span>
+                    <span class="bus-chip">616</span>
+                    <span class="bus-chip">805</span>
+                    <span class="bus-chip">藍 18</span>
+                    <span class="bus-chip">F201</span>
+                    <span class="bus-chip">F202</span>
+                  </div>
+                  <div style="font-size:0.76rem;color:var(--subtle);margin-top:4px;">尖峰多數約 5–20 分一班（F201／F202 為社區巴士班距較長）</div>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>新莊國民運動中心</strong></td>
+                <td style="white-space:nowrap;">300 公尺</td>
+                <td>
+                  <div class="bus-chips">
+                    <span class="bus-chip">960</span>
+                    <span class="bus-chip">F201</span>
+                    <span class="bus-chip">F202</span>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>新莊田徑場</strong></td>
+                <td style="white-space:nowrap;">450 公尺</td>
+                <td>
+                  <div class="bus-chips">
+                    <span class="bus-chip">99</span>
+                    <span class="bus-chip">299</span>
+                    <span class="bus-chip">805</span>
+                    <span class="bus-chip">845</span>
+                    <span class="bus-chip">960</span>
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+
+          <h3 style="margin:18px 0 4px;font-size:1.02rem;color:var(--ink);">自行開車建議路線</h3>
+          <ul class="route-list">
+            <li><strong>國道一號：</strong>五股交流道 → 台 64 線或新北大道 → 中華路一段</li>
+            <li><strong>國道三號：</strong>中和交流道 → 台 64 線，或土城交流道 → 台 65 線新莊出口 → 中正路 → 新泰路 → 中華路一段</li>
+          </ul>
+        </div>
+
+        <div class="card map-card">
+          <div class="diagram-stage" data-lightbox-stage="transit" data-caption="捷運新莊站步行至新莊體育館與周邊公車站示意圖">
+            <img src="assets/transit_map.jpg" alt="捷運新莊站與公車站步行至新莊體育館示意插圖" />
+            <svg class="diagram-overlay" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <rect x="698" y="84" width="204" height="44" rx="22" fill="#8131B0" stroke="#FFE600" stroke-width="3"/>
+              <text x="800" y="114" fill="#FFFFFF" font-size="23" font-weight="900" text-anchor="middle" font-family="Noto Sans TC, sans-serif">新莊體育館</text>
+
+              <rect x="336" y="142" width="166" height="36" rx="18" fill="#8131B0" stroke="#fff" stroke-width="2"/>
+              <text x="419" y="167" fill="#fff" font-size="19" font-weight="800" text-anchor="middle" font-family="Noto Sans TC, sans-serif">公車站・田徑場</text>
+
+              <rect x="1084" y="138" width="186" height="36" rx="18" fill="#D4206E" stroke="#fff" stroke-width="2"/>
+              <text x="1177" y="163" fill="#fff" font-size="19" font-weight="800" text-anchor="middle" font-family="Noto Sans TC, sans-serif">公車站・中華路</text>
+
+              <rect x="1114" y="348" width="206" height="36" rx="18" fill="#5B1E82" stroke="#FFE600" stroke-width="2"/>
+              <text x="1217" y="373" fill="#FFE600" font-size="19" font-weight="800" text-anchor="middle" font-family="Noto Sans TC, sans-serif">公車站・體育館</text>
+
+              <rect x="576" y="544" width="200" height="38" rx="19" fill="#007A94" stroke="#62EBFF" stroke-width="2.5"/>
+              <text x="676" y="570" fill="#FFFFFF" font-size="19" font-weight="900" text-anchor="middle" font-family="Noto Sans TC, sans-serif">步行沿中華路一段</text>
+
+              <rect x="860" y="794" width="286" height="48" rx="24" fill="#FFE600" stroke="#8131B0" stroke-width="3.5"/>
+              <text x="1003" y="827" fill="#271538" font-size="24" font-weight="900" text-anchor="middle" font-family="Noto Sans TC, sans-serif">捷運新莊站（橘線）</text>
+            </svg>
+            <span class="zoom-hint">點擊放大</span>
+          </div>
+          <div class="photo-caption">
+            <strong>大眾運輸動線示意圖</strong>
+            <span>橘線新莊站步行沿中華路一段</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: QR Code Share Banner -->
+    <section id="qr">
+      <div class="qr-banner">
+        <div class="qr-info">
+          <img class="qr-logo" src="assets/logo_116.png" alt="116年全中運 官方標誌" />
+          <span class="section-tag" style="margin:4px 0 0;">SHARE &amp; SCAN</span>
+          <h2 style="margin:0;">手機掃描開啟本網站</h2>
+          <p class="section-note" style="max-width:480px;margin:0;">
+            將手機連上同一個 Wi-Fi 後掃描右側 QR Code 即可直接瀏覽新莊體育館交通與導航資訊，也可以列印張貼於活動現場或群組分享。
+          </p>
+          <div class="qr-url" id="qrUrlText">http://192.168.0.91:8080/</div>
+        </div>
+
+        <div class="qr-frame">
+          <img src="qrcode.png" alt="新莊體育館交通資訊網站 QR Code" />
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;">
+      <div>
+        <span class="footer-logo">
+          <img src="assets/logo_116.png" alt="116年全中運 官方標誌" />
+        </span>
+      </div>
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:0.9rem;">
+        <a href="https://sport116ntpc.com/" target="_blank" rel="noopener noreferrer">116年全中運官方網站</a>
+        <span style="opacity:0.6;">｜</span>
+        <a href="https://www.ntpc.gov.tw/" target="_blank" rel="noopener noreferrer">新北市政府官網</a>
+        <span style="opacity:0.6;">｜</span>
+        <a href="https://www.facebook.com/myntpc" target="_blank" rel="noopener noreferrer">我的新北市 FB</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="圖片放大檢視">
+    <button class="lightbox-close" type="button" id="lightboxClose" aria-label="關閉">×</button>
+    <div class="lightbox-inner">
+      <div class="lb-stage" id="lbStage"></div>
+      <div class="lightbox-cap" id="lightboxCap"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    // Copy address helper
+    const toastEl = document.getElementById('toast');
+    let toastTimer;
+    function showToast(msg) {
+      toastEl.textContent = msg;
+      toastEl.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2200);
+    }
+
+    document.querySelectorAll('[data-copy]').forEach(btn => {
+      btn.addEventListener('click', async () => {
+        const text = btn.getAttribute('data-copy');
+        try {
+          await navigator.clipboard.writeText(text);
+          showToast('已複製地址：' + text);
+        } catch {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          ta.remove();
+          showToast('已複製地址：' + text);
+        }
+      });
+    });
+
+    // Parking filter tabs
+    const tabs = document.querySelectorAll('.filter-tab');
+    const cards = document.querySelectorAll('.park-card');
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        tabs.forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+        const filter = tab.getAttribute('data-filter');
+        cards.forEach(card => {
+          const match = filter === 'all' || card.getAttribute('data-category') === filter;
+          card.classList.toggle('hidden', !match);
+        });
+      });
+    });
+
+    // Lightbox for composite image + SVG overlay stages
+    const lb = document.getElementById('lightbox');
+    const lbStage = document.getElementById('lbStage');
+    const lbCap = document.getElementById('lightboxCap');
+    const lbClose = document.getElementById('lightboxClose');
+    function closeLb() { lb.classList.remove('open'); lbStage.innerHTML = ''; }
+    document.querySelectorAll('[data-lightbox-stage]').forEach(stage => {
+      stage.addEventListener('click', e => {
+        if (e.target.closest('a.pin-link')) return;
+        lbStage.innerHTML = '';
+        const img = stage.querySelector('img').cloneNode(true);
+        lbStage.appendChild(img);
+        const svg = stage.querySelector('svg');
+        if (svg) lbStage.appendChild(svg.cloneNode(true));
+        lbCap.textContent = stage.getAttribute('data-caption') || '';
+        lb.classList.add('open');
+      });
+    });
+    lbClose.addEventListener('click', closeLb);
+    lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
+  </script>
+</body>
+</html>
